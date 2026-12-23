@@ -6,92 +6,40 @@
       'nav.graph': 'Graph', 'nav.home': 'Home', 'nav.bio': 'Bio',
       'nav.pet': 'Selected projects', 'nav.contact': 'Contact', 'nav.posts': 'Posts',
       'hero.label': 'Personal page',
-      'hero.sub': 'Student. Solo developer. Building software that works without asking the cloud for permission.',
+      'hero.sub': 'Student. Developer. I write desktop apps and tools.',
       'hero.location': 'Location', 'hero.locationVal': 'Moscow, Russia',
-      'hero.age': 'Age', 'hero.status': 'Status', 'hero.statusVal': 'Student · Hobby developer',
+      'hero.age': 'Age', 'hero.status': 'Status', 'hero.statusVal': 'Student · Developer',
+      'hero.shift': 'When do I work?',
       'portrait.caption': 'Portrait · 肖像',
       'stack.label': 'Stack',
-      'stack.intro': 'Daily tools — GitHub shields.',
+      'stack.intro': 'What I use to build and maintain projects: languages, shells, libraries, utilities, IDEs, and the machines I work on.',
+      'stack.langs': 'Languages', 'stack.frameworks': 'Stack', 'stack.libs': 'Libraries',
+      'stack.tools': 'Utilities', 'stack.ides': 'IDE', 'stack.os': 'OS',
+      'stack.langs.note': 'Systems code, interfaces, scripts, and local data.',
+      'stack.frameworks.note': 'Desktop, web, and bundling: Tauri and Electron next to React and Vite.',
+      'stack.libs.note': 'Networking, storage, rendering, and local models where the project needs them.',
+      'stack.tools.note': 'Repos, CI, packages, and UI checks before a release.',
+      'stack.ides.note': 'Main editor is Cursor, with VS Code and the system terminal beside it.',
+      'stack.os.note': 'Daily work across Linux, macOS, and Windows.',
       'comments.title': 'Discussion',
       'bio.title': 'Bio',
       'bio.h.about': 'About me',
-      'bio.about.1': 'I am a software developer building my own applications, tools, and software systems. My main interest is the full development cycle: from idea and architecture design to interface implementation, data storage, and integrating components into a single system.',
-      'bio.about.2': 'I see programming not only as writing code, but as a tool for solving problems. I like to understand how technologies work, explore approaches on my own, and create software that can be used in real work, evolved, and adapted to specific needs.',
-      'bio.h.start': 'Where it started',
-      'bio.start.1': 'My interest in computers appeared before I had a clear direction in development. At first I was drawn to exploring the software environment, reshaping it for myself, figuring out networks and virtual machines, experimenting with settings, and understanding how systems work from the inside.',
-      'bio.start.2': 'In 2021 that interest grew into my first project — <strong>Tiver</strong>, a social network that a friend and I started building with plain HTML and CSS, without knowing JavaScript. Work on the first version lasted about six months. As often happens, the project was eventually shelved. The original version now lives at <a href="https://github.com/EZH001/Tiver" target="_blank" rel="noopener">EZH001/Tiver</a>, and the modernized version <a href="https://github.com/krwg/tiver" target="_blank" rel="noopener">krwg/tiver</a> was built by me. Today it is more of a showcase piece — a reminder of that first project.',
-      'bio.start.3': 'Tiver was an important stage for me: I saw that programming lets you not only change existing solutions, but create your own products from scratch. An idea that used to exist only in my head could gradually become a working interface and a functional system.',
-      'bio.start.4': 'After that I kept learning Python, building small projects, experimenting with Tkinter, and making custom Telegram themes. In parallel I went deeper into networking and virtualization. One of my projects was <strong>JKeep</strong> — a Tkinter app.',
-      'bio.start.5': 'At some point studies and other obligations pushed personal development into the background. The interest in building software remained.',
-      'bio.h.return': 'Returning to development',
-      'bio.return.1': 'In April 2026 I returned to active work on my own projects. This time the approach became more systematic: instead of isolated experiments I started paying more attention to architecture, application structure, data organization, extensibility, and long-term product growth.',
-      'bio.return.2': 'One of the first projects of this stage was <a href="https://github.com/krwg/cultiva" target="_blank" rel="noopener">Cultiva</a> — an offline habit tracker built around consecutive growth. Working on it helped me go deeper into JavaScript and Electron, and think through app structure, local data storage, and plugin-based extensibility.',
-      'bio.return.3': 'Today I treat every new project not only as a chance to ship another idea, but as a way to understand engineering problems better, test architectural decisions, and expand my technical experience.',
-      'bio.h.work': 'What I work on',
-      'bio.work.1': 'My work is not limited to one type of application. I am interested in building both small specialized tools and more complex systems with several interconnected modules.',
-      'bio.work.2': 'My experience includes desktop apps, local databases, interface design, automation tools, and functionality aimed at concrete practical tasks.',
-      'bio.work.3': 'A separate direction is software for physical devices. For example, I built a tool for preparing text and images for a graphics plotter — <a href="https://github.com/krwg/grbl-writer" target="_blank" rel="noopener">grbl-writer</a>: converting source content into vector trajectories the device can reproduce. In that area I also experimented with custom fonts, including stroke features important for plotter output.',
-      'bio.work.4': 'I am drawn to problems where software logic must account not only for a digital representation of data, but for a physical result: mechanism motion, tool path, or equipment constraints.',
-      'bio.work.5': 'Another important track is business systems. I am building my own ERP system <a href="https://github.com/krwg/metrika" target="_blank" rel="noopener">Metrika</a>, designing application modules, data structure, access rights, workflows, and component interaction. What attracts me here is the chance to understand the domain myself and build a tool that matches real processes, instead of forcing every task into a preset model.',
-      'bio.h.approach': 'Engineering approach',
-      'bio.approach.intro': 'In my projects I follow several principles.',
-      'bio.pr1.t': 'Independence in development',
-      'bio.pr1.d': 'It matters to me to understand how the software I build is put together. I aim to go through the main stages myself, understand technical constraints, and make architectural decisions consciously.',
-      'bio.pr2.t': 'Architecture as a foundation for growth',
-      'bio.pr2.d': 'A working prototype is only the beginning. As a project grows you need to account for data structure, module boundaries, access rights, extensibility, and the consequences of new technical decisions.',
-      'bio.pr3.t': 'Privacy and local-first work',
-      'bio.pr3.d': 'I prefer solutions that give users control over their own data and do not require cloud infrastructure where it can be avoided. Where possible I avoid unnecessary telemetry and mandatory subscriptions as the basis of an app.',
-      'bio.pr4.t': 'Attention to the interface',
-      'bio.pr4.d': 'Functionality should come with clear interaction. Interface, application logic, and internal data organization are parts of one product for me, not separate tasks.',
-      'bio.pr5.t': 'Openness and practical value',
-      'bio.pr5.d': 'I am drawn to software that can be studied, evolved, and adapted to one\'s own needs. Technical complexity is not a goal by itself: what matters more is the problem the product solves and how consistently it is implemented.',
-      'bio.h.tech': 'Technologies and growth',
-      'bio.tech.1': 'In my current work I use JavaScript, TypeScript, Python, HTML, and CSS. For desktop apps I use Electron; for local storage — SQLite.',
-      'bio.tech.2': 'I am expanding toward Rust and Tauri, learning how to build apps with those technologies, and exploring RAG, local large language models, and how LLMs work.',
-      'bio.tech.3': 'I am interested not only in integrating ready-made tools, but in understanding their internals: how data is processed, how components interact, which constraints shape architecture, and where the limits of a chosen approach lie.',
-      'bio.tech.4': 'I treat skill growth as a continuous process. New languages and tools are not an end in themselves — they help solve a wider range of problems and choose the right technology for a given project.',
-      'bio.h.future': 'Where I am heading',
-      'bio.future.1': 'My long-term goal is to create my own software products and grow them into sustainable, interconnected solutions. I want to keep going deeper into software architecture and expand experience building apps that solve real user and business problems.',
-      'bio.future.2': 'Looking ahead, I am considering building my own business — whether growing my own products or developing specialized software for companies and other domains.',
-      'bio.future.3': 'I want to stay at the intersection of engineering and practice: study real processes, find problems that software can solve, and build tools that make work clearer, more convenient, and more effective.',
-      'bio.future.4': 'My compass is to create software whose structure I understand, whose purpose I can explain, and whose development does not end at the first working version.',
+      'bio.about.1': 'I build software: applications and tools from architecture to interface and local data. Right now I am shipping zapp and BLIP.',
+      'bio.about.2': 'I write desktop software meant for daily use: a clear interface, its own logic, and control over what happens on the user\'s machine.',
+      'bio.h.bg': 'Background',
+      'bio.bg.1': 'In 2021 I started with <a href="https://github.com/krwg/tiver" target="_blank" rel="noopener">Tiver</a> — a first social network in HTML/CSS with a friend. After that: Python, Tkinter, networks, and virtualization.',
+      'bio.bg.2': 'In 2026 I came back to development more systematically: Electron, local data, then Rust and Tauri. The background stayed the same — desktop apps, networks, and tools for a concrete job.',
       'bio.t1': 'First project <a href="https://github.com/EZH001/Tiver" target="_blank" rel="noopener">Tiver</a> — social network with a friend. Six months on HTML/CSS.',
       'bio.t2': 'Python, <strong>JKeep</strong> on Tkinter, Telegram themes, networks and virtualization.',
-      'bio.t3': 'Return. <a href="https://github.com/krwg/cultiva" target="_blank" rel="noopener">Cultiva</a>, <a href="https://github.com/krwg/metrika" target="_blank" rel="noopener">Metrika</a>, <a href="https://github.com/krwg/blip" target="_blank" rel="noopener">BLIP</a>, Rust, Tauri, local AI.',
-      'studio.blockTitle': 'Studio',
-      'studio.more': 'Learn more',
-      'studio.intro': 'Independent studio, founded 2026. Not scattered pet projects — an <em>ecosystem</em> on the user\'s machine: apps, intelligence, and games — one philosophy, one author.',
-      'studio.p2d': 'Local AI and metadata. Offline-first intelligence — no upload to foreign data centers.',
-      'studio.p3d': 'The game wing. No live service, battle pass, or FOMO. Just a game worth finishing.',
-      'studio.p1d': 'Software on your computer. Senza, Cultiva, BLIP, Flint — no cloud or accounts required.',
+      'bio.t3': 'Return. Electron, then Rust and Tauri. Now — <a href="https://krwg.github.io/zapp/" target="_blank" rel="noopener">zapp</a> and <a href="https://krwg.github.io/blip/" target="_blank" rel="noopener">BLIP</a>.',
       'pet.title': 'Selected projects',
-      'pet.lead': 'Projects where I test architectural decisions and grow products beyond the first working version.',
-      'pet.metrika.status': 'In progress',
-      'pet.metrika.hanko': '開発',
-      'pet.metrika.tag': 'ERP system',
-      'pet.metrika.1': 'Metrika is my project in business-process automation. I am building it as a local system for managing various aspects of an organization.',
-      'pet.metrika.2': 'At its core are a desktop Electron app and a local SQLite database. The architecture provides organization-level data separation, user roles, and access control for operations.',
-      'pet.metrika.3': 'The system is evolving toward warehouse, catalog, supply, assembly, sales, documents, and counterparty workflows. An important part of the work is not only implementing individual features, but designing links between entities, documents, work interfaces, and business processes.',
-      'pet.metrika.4': 'For me Metrika is a chance to study and apply in practice the principles of building applied information systems — from data model and access rights to user workplaces and integration mechanisms.',
-      'pet.cultiva.status': 'Active',
-      'pet.cultiva.hanko': '現行',
-      'pet.cultiva.tag': 'Offline habit tracker',
-      'pet.cultiva.1': 'Cultiva is a habit-tracking app focused on local data storage, consistency, and long-term use.',
-      'pet.cultiva.2': 'The project is built around gradual growth: the user watches their own progress, and the app presents it as a continuous process rather than a set of isolated checkmarks.',
-      'pet.cultiva.3': 'Beyond core features, I pay attention to extensibility and plugin-based growth. For me Cultiva is not just a habit utility, but a place to work on desktop architecture, user experience, and a modular approach to development.',
-      'pet.blip.status': 'In progress',
-      'pet.blip.hanko': '開発',
-      'pet.blip.tag': 'Local messenger',
-      'pet.blip.1': 'BLIP is a communications project. Its direction is messaging on a local network and exploring device interaction without mandatory dependence on centralized cloud infrastructure.',
-      'pet.blip.2': 'Here I care about networking, message exchange, and building a system where local operation and user control of the environment are fundamental.',
-      'pet.blip.3': 'BLIP reflects my interest in developing not only user interfaces, but the system logic behind them.',
-      'pet.desk.status': 'Live',
-      'pet.desk.hanko': '現行',
-      'pet.desk.tag': 'Workspace museum',
-      'pet.desk.1': 'THE DESK PROJECT is a personal project about the history and evolution of my workspace.',
-      'pet.desk.2': 'Over several years it changed gradually — from a regular laptop to a full workstation. Gear, layout, how I work, and even my interests kept shifting. Along the way a lot of photographs piled up, each one keeping a separate moment of that story.',
-      'pet.desk.3': 'I wanted to gather them in one place and turn an ordinary photo archive into something more — a digital history of the workspace I can return to, extend, and watch change.',
-      'pet.desk.4': 'The project brings together my love of technology, visual design, and the habit of constantly improving things. THE DESK PROJECT is less about the computer and peripherals than about a space that slowly becomes a reflection of its owner.',
+      'pet.lead': 'Two products I am still growing past the first working version.',
+      'pet.zapp.status': 'Released', 'pet.zapp.hanko': '現行', 'pet.zapp.tag': 'Quiet zapret client',
+      'pet.zapp.1': 'zapp is a Windows desktop client in Rust and Tauri. It finds a zapret strategy that works for your ISP, keeps it running in the background, and shows whether YouTube and Discord are alive.',
+      'pet.zapp.2': 'Instead of BAT files and an open console: one button, a tray icon, and separate updates for the app, the engine, and the strategies.',
+      'pet.blip.status': 'Active', 'pet.blip.hanko': '現行', 'pet.blip.tag': 'LAN messenger',
+      'pet.blip.1': 'BLIP is a peer-to-peer messenger for one local network or VPN. Text, files, voice, video, and screen share — no cloud, no servers, no accounts.',
+      'pet.blip.2': 'The stable line is Electron Spark. A Rust and Tauri beta is moving in parallel.',
       'graph.title': 'Graph',
       'graph.lead': 'Site map: nodes, links, backlinks. Drag · pan · zoom · click.',
       'graph.legend.hub': 'krwg', 'graph.legend.page': 'Pages', 'graph.legend.note': 'Notes',
@@ -99,9 +47,8 @@
       'graph.backlinks': 'Linked from', 'graph.tip.open': 'Open →',
       'graph.node.krwg': 'krwg', 'graph.node.home': 'Home', 'graph.node.graph': 'Graph',
       'graph.node.bio': 'Bio', 'graph.node.pet': 'Selected projects', 'graph.node.posts': 'Posts', 'graph.node.contact': 'Contact',
-      'graph.node.desk': 'THE DESK PROJECT',
-      'graph.node.metrika': 'Metrika', 'graph.node.cultiva': 'Cultiva', 'graph.node.blip': 'BLIP',
-      'graph.node.grbl': 'GRBL Writer', 'graph.node.tiver': 'Tiver', 'graph.node.jkeep': 'JKeep',
+      'graph.node.zapp': 'zapp', 'graph.node.blip': 'BLIP',
+      'graph.node.tiver': 'Tiver', 'graph.node.work': 'When I work',
       'contact.title': 'Contact',
       'contact.lead': 'Open to discussions, collaborations, and good conversations about software. If our views align — <em>write</em>.',
       'posts.title': 'Posts',
@@ -112,99 +59,51 @@
       'posts.back': '← Back to posts',
       'posts.by': 'By',
       'posts.tag': 'Telegraph',
+      'posts.tagLocal': 'Note',
       'posts.openTelegraph': 'Open in Telegraph →',
-      'posts.error': 'Could not load this post. Open it on Telegraph or add to posts-cache.json.'
+      'posts.openSource': 'Open site →',
+      'posts.error': 'Could not load this post. Open it on Telegraph or add to posts-cache.json.',
+      'title.graph': 'Graph — krwg', 'title.bio': 'Bio — krwg',
+      'title.pet': 'Selected projects — krwg', 'title.posts': 'Posts — krwg', 'title.contact': 'Contact — krwg'
     },
     ru: {
       'nav.graph': 'Граф', 'nav.home': 'Главная', 'nav.bio': 'Биография',
       'nav.pet': 'Избранные проекты', 'nav.contact': 'Контакт', 'nav.posts': 'Посты',
       'hero.label': 'Личная страница',
-      'hero.sub': 'Студент. Соло-разработчик. Строю софт, который работает без разрешения облака.',
+      'hero.sub': 'Студент. Разработчик. Пишу настольные приложения и инструменты.',
       'hero.location': 'Локация', 'hero.locationVal': 'Москва, Россия',
-      'hero.age': 'Возраст', 'hero.status': 'Статус', 'hero.statusVal': 'Студент · Хобби-разработчик',
+      'hero.age': 'Возраст', 'hero.status': 'Статус', 'hero.statusVal': 'Студент · Разработчик',
+      'hero.shift': 'Когда я работаю?',
       'portrait.caption': 'Портрет · 肖像',
       'stack.label': 'Стек',
-      'stack.intro': 'Инструменты в ежедневной ротации — GitHub shields.',
+      'stack.intro': 'Чем собираю и сопровождаю проекты: языки, оболочки, библиотеки, утилиты, IDE и рабочие ОС.',
+      'stack.langs': 'Языки', 'stack.frameworks': 'Стек', 'stack.libs': 'Библиотеки',
+      'stack.tools': 'Утилиты', 'stack.ides': 'IDE', 'stack.os': 'ОС',
+      'stack.langs.note': 'Системный код, интерфейсы, скрипты и локальные данные.',
+      'stack.frameworks.note': 'Десктоп, веб и сборка: Tauri и Electron рядом с React и Vite.',
+      'stack.libs.note': 'Сеть, хранение, рендер и локальные модели в тех проектах, где это нужно.',
+      'stack.tools.note': 'Репозитории, CI, пакеты и проверка интерфейса перед релизом.',
+      'stack.ides.note': 'Основная среда — Cursor, рядом VS Code и системный терминал.',
+      'stack.os.note': 'Рабочие машины: Linux, macOS и Windows.',
       'comments.title': 'Обсуждение',
       'bio.title': 'Биография',
       'bio.h.about': 'Обо мне',
-      'bio.about.1': 'Я разработчик программного обеспечения, создающий собственные приложения, инструменты и программные системы. Мой основной интерес — полный цикл разработки: от идеи и проектирования архитектуры до реализации интерфейса, организации хранения данных и интеграции отдельных компонентов в единую систему.',
-      'bio.about.2': 'Я рассматриваю программирование не только как написание кода, но и как инструмент решения задач. Мне интересно разбираться в устройстве технологий, самостоятельно исследовать возможные подходы и создавать программное обеспечение, которое можно использовать в реальной работе, развивать и адаптировать под конкретные потребности.',
-      'bio.h.start': 'С чего всё началось',
-      'bio.start.1': 'Мой интерес к компьютерам появился раньше, чем сформировалось конкретное направление в разработке. Изначально меня привлекала возможность исследовать программную среду, изменять её под себя, разбираться в сетях и виртуальных машинах, экспериментировать с настройками и понимать, как устроены системы изнутри.',
-      'bio.start.2': 'В 2021 году этот интерес перерос в первый проект — <strong>Tiver</strong>, социальную сеть, которую мы с другом начали разрабатывать на чистых HTML, CSS и без знания JavaScript. Работа над первой версией продолжалась около шести месяцев. Однако, к сожалению, как бывает нередко, проекты забрасываются. Сейчас её первая версия лежит по адресу <a href="https://github.com/EZH001/Tiver" target="_blank" rel="noopener">EZH001/Tiver</a>, а модернизированная, её современная версия <a href="https://github.com/krwg/tiver" target="_blank" rel="noopener">krwg/tiver</a> уже была сделана мной. Сейчас это больше витринный экспонат, напоминающий о первом проекте.',
-      'bio.start.3': 'Tiver стал для меня важным этапом: я увидел, что программирование позволяет не просто изменять существующие решения, но и создавать собственные продукты с нуля. Идея, которая раньше существовала только в голове, могла постепенно превращаться в работающий интерфейс и функциональную систему.',
-      'bio.start.4': 'После этого я продолжил изучать Python, создавать небольшие проекты, экспериментировать с Tkinter и разрабатывать собственные темы для Telegram. Параллельно углублялся в сетевые технологии и виртуализацию. Одним из моих проектов стал <strong>JKeep</strong> — приложение на Tkinter.',
-      'bio.start.5': 'В определённый момент учёба и другие обязательства отодвинули личную разработку на второй план. Однако интерес к созданию программного обеспечения сохранился.',
-      'bio.h.return': 'Возвращение к разработке',
-      'bio.return.1': 'В апреле 2026 года я вернулся к активной работе над собственными проектами. На этот раз мой подход стал более системным: вместо отдельных экспериментов я начал уделять больше внимания архитектуре, структуре приложений, организации данных, расширяемости и долгосрочному развитию программных продуктов.',
-      'bio.return.2': 'Одним из первых проектов этого этапа стала <a href="https://github.com/krwg/cultiva" target="_blank" rel="noopener">Cultiva</a> — офлайн-трекер привычек, построенный вокруг идеи последовательного развития. Работа над ним помогла мне углубиться в JavaScript и Electron, а также продумать структуру приложения, локальное хранение данных и возможность расширения функциональности через плагины.',
-      'bio.return.3': 'Сегодня я рассматриваю каждый новый проект не только как возможность реализовать очередную идею, но и как способ лучше разобраться в инженерных задачах, проверить архитектурные решения и расширить собственный технический опыт.',
-      'bio.h.work': 'Чем я занимаюсь',
-      'bio.work.1': 'Моя работа не ограничивается одним типом приложений. Мне интересно разрабатывать как небольшие специализированные инструменты, так и более сложные системы с несколькими взаимосвязанными модулями.',
-      'bio.work.2': 'В моём опыте — разработка приложений для настольных систем, работа с локальными базами данных, проектирование интерфейсов, создание инструментов автоматизации и реализация функциональности, ориентированной на конкретные практические задачи.',
-      'bio.work.3': 'Отдельное направление — программное обеспечение для физических устройств. Например, я самостоятельно разрабатывал инструмент для подготовки текста и изображений к выводу на графический плоттер <a href="https://github.com/krwg/grbl-writer" target="_blank" rel="noopener">grbl-writer</a>: преобразования исходного содержимого в векторные траектории, пригодные для дальнейшего воспроизведения устройством. В рамках этого направления я также экспериментировал с созданием собственных шрифтов, в том числе с особенностями начертания, важными для воспроизведения текста плоттером.',
-      'bio.work.4': 'Мне интересны задачи, в которых программная логика должна учитывать не только цифровое представление данных, но и результат физического действия: движение механизма, траекторию инструмента или особенности оборудования.',
-      'bio.work.5': 'Другой важный вектор — разработка бизнес-систем. Я занимаюсь созданием собственной ERP-системы <a href="https://github.com/krwg/metrika" target="_blank" rel="noopener">Metrika</a>, проектируя прикладные модули, структуру данных, права доступа, рабочие процессы и взаимодействие компонентов. Здесь меня привлекает возможность самостоятельно разобраться в предметной области и построить программный инструмент, соответствующий реальным процессам, а не пытаться подогнать любую задачу под заранее заданную модель.',
-      'bio.h.approach': 'Инженерный подход',
-      'bio.approach.intro': 'В своих проектах я придерживаюсь нескольких принципов.',
-      'bio.pr1.t': 'Самостоятельность в разработке',
-      'bio.pr1.d': 'Мне важно понимать, как устроено создаваемое программное обеспечение. Я стремлюсь самостоятельно проходить основные этапы разработки, разбираться в технических ограничениях и принимать архитектурные решения осознанно.',
-      'bio.pr2.t': 'Архитектура как основа развития',
-      'bio.pr2.d': 'Работающий прототип — лишь начало. При развитии проекта необходимо учитывать структуру данных, границы между модулями, права доступа, расширяемость и последствия новых технических решений.',
-      'bio.pr3.t': 'Приватность и локальная работа',
-      'bio.pr3.d': 'Я отдаю предпочтение решениям, которые предоставляют пользователю контроль над собственными данными и не требуют облачной инфраструктуры там, где без неё можно обойтись. По возможности я избегаю ненужной телеметрии и обязательных подписок как основы работы приложения.',
-      'bio.pr4.t': 'Внимание к интерфейсу',
-      'bio.pr4.d': 'Функциональность должна сопровождаться понятным взаимодействием. Интерфейс, логика приложения и внутренняя организация данных для меня являются частями одного продукта, а не независимыми задачами.',
-      'bio.pr5.t': 'Открытость и практическая ценность',
-      'bio.pr5.d': 'Мне близка идея программного обеспечения, которое можно изучать, развивать и адаптировать под собственные потребности. При этом техническая сложность сама по себе не является целью: важнее, какую задачу решает продукт и насколько последовательно он реализован.',
-      'bio.h.tech': 'Технологии и развитие',
-      'bio.tech.1': 'В своей текущей работе я использую JavaScript, TypeScript, Python, HTML и CSS. Для разработки настольных приложений применяю Electron, а для локального хранения данных — SQLite.',
-      'bio.tech.2': 'Сейчас я расширяю технический кругозор в направлении Rust и Tauri, изучаю подходы к построению приложений с использованием этих технологий, а также исследую RAG, локальные большие языковые модели и принципы устройства LLM.',
-      'bio.tech.3': 'Мне интересно не просто интегрировать готовые инструменты, но и понимать их внутреннюю механику: как организована обработка данных, как компоненты взаимодействуют друг с другом, какие ограничения определяют архитектуру и где проходят границы применимости выбранного решения.',
-      'bio.tech.4': 'Я рассматриваю развитие технических навыков как непрерывный процесс. Новые языки и инструменты для меня — не самоцель, а средства, которые помогают решать более широкий круг задач и выбирать подходящую технологию под конкретный проект.',
-      'bio.h.future': 'Куда я двигаюсь',
-      'bio.future.1': 'Моя долгосрочная цель — создавать собственные программные продукты и развивать их в устойчивые, взаимосвязанные решения. Я хочу продолжать углубляться в архитектуру программных систем и расширять опыт разработки приложений, которые решают реальные пользовательские и бизнес-задачи.',
-      'bio.future.2': 'В перспективе я рассматриваю создание собственного бизнеса. Это может быть развитие собственных программных продуктов или разработка специализированного программного обеспечения для предприятий и других сфер деятельности.',
-      'bio.future.3': 'Мне интересно находиться на пересечении инженерии и практики: изучать реальные процессы, находить в них задачи, которые можно решить программными средствами, и создавать инструменты, которые делают работу понятнее, удобнее и эффективнее.',
-      'bio.future.4': 'Мой ориентир — самостоятельно создавать программное обеспечение, устройство которого я понимаю, назначение которого могу объяснить, а развитие которого не заканчивается на первой работающей версии.',
+      'bio.about.1': 'Я разработчик программного обеспечения: собираю приложения и инструменты от архитектуры до интерфейса и локальных данных. Сейчас веду zapp и BLIP.',
+      'bio.about.2': 'Пишу настольный софт, с которым можно работать каждый день: понятный интерфейс, своя логика, контроль над тем, что происходит на машине пользователя.',
+      'bio.h.bg': 'Бэкграунд',
+      'bio.bg.1': 'В 2021 году начал с <a href="https://github.com/krwg/tiver" target="_blank" rel="noopener">Tiver</a> — первой социальной сети на HTML/CSS вместе с другом. Потом Python, Tkinter, сети и виртуализация.',
+      'bio.bg.2': 'В 2026 вернулся к разработке уже системнее: Electron, локальные данные, затем Rust и Tauri. Фон остался прежним — настольные приложения, сети и инструменты под конкретную задачу.',
       'bio.t1': 'Первый проект <a href="https://github.com/EZH001/Tiver" target="_blank" rel="noopener">Tiver</a> — социальная сеть с другом. Шесть месяцев на HTML/CSS.',
       'bio.t2': 'Python, <strong>JKeep</strong> на Tkinter, темы для Telegram, сети и виртуализация.',
-      'bio.t3': 'Возвращение. <a href="https://github.com/krwg/cultiva" target="_blank" rel="noopener">Cultiva</a>, <a href="https://github.com/krwg/metrika" target="_blank" rel="noopener">Metrika</a>, <a href="https://github.com/krwg/blip" target="_blank" rel="noopener">BLIP</a>, Rust, Tauri, локальный AI.',
-      'studio.blockTitle': 'Студия',
-      'studio.more': 'Подробнее',
-      'studio.intro': 'Независимая студия, основанная в 2026. Не набор пет-проектов, а <em>экосистема</em> на машине пользователя: приложения, интеллект и игры — связаны одной философией и одним автором.',
-      'studio.p1d': 'Софт на вашем компьютере. Senza, Cultiva, BLIP, Flint — всё работает без облака и аккаунтов.',
-      'studio.p2d': 'Локальный AI и метаданные. Offline-first интеллект, который не требует загрузки в чужие дата-центры.',
-      'studio.p3d': 'Игровое крыло студии. Без live service, battle pass и FOMO. Просто игра, которую хочется дойти.',
+      'bio.t3': 'Возвращение. Electron, затем Rust и Tauri. Сейчас — <a href="https://krwg.github.io/zapp/" target="_blank" rel="noopener">zapp</a> и <a href="https://krwg.github.io/blip/" target="_blank" rel="noopener">BLIP</a>.',
       'pet.title': 'Избранные проекты',
-      'pet.lead': 'Проекты, в которых я проверяю архитектурные решения и развиваю продукты за пределами первой рабочей версии.',
-      'pet.metrika.status': 'В разработке',
-      'pet.metrika.hanko': '開発',
-      'pet.metrika.tag': 'ERP-система',
-      'pet.metrika.1': 'Metrika — мой проект в области автоматизации бизнес-процессов. Я разрабатываю его как локальную систему для управления различными аспектами деятельности организации.',
-      'pet.metrika.2': 'В основе проекта лежат настольное приложение на Electron и локальная база данных SQLite. Архитектура предусматривает разделение данных организаций, пользовательские роли и разграничение доступа к операциям.',
-      'pet.metrika.3': 'Система развивается в направлении управления складом, номенклатурой, поставками, сборкой, продажами, документами и взаимодействием с контрагентами. Важная часть работы — не только реализация отдельных функций, но и проектирование связей между сущностями, документами, рабочими интерфейсами и бизнес-процессами.',
-      'pet.metrika.4': 'Metrika для меня — возможность изучать и применять на практике принципы построения прикладных информационных систем: от модели данных и прав доступа до пользовательских рабочих мест и интеграционных механизмов.',
-      'pet.cultiva.status': 'Активный',
-      'pet.cultiva.hanko': '現行',
-      'pet.cultiva.tag': 'Офлайн-трекер привычек',
-      'pet.cultiva.1': 'Cultiva — приложение для отслеживания привычек, в котором акцент сделан на локальном хранении данных, последовательности и долгосрочном использовании.',
-      'pet.cultiva.2': 'Проект строится вокруг идеи постепенного развития: пользователь наблюдает за собственным прогрессом, а приложение представляет его как последовательный процесс, а не набор изолированных отметок.',
-      'pet.cultiva.3': 'Помимо основной функциональности, я уделяю внимание расширяемости приложения и возможности развития через плагины. Для меня Cultiva — не просто утилита для привычек, но и площадка для работы с архитектурой настольного приложения, пользовательским опытом и модульным подходом к разработке.',
-      'pet.blip.status': 'В разработке',
-      'pet.blip.hanko': '開発',
-      'pet.blip.tag': 'Локальный мессенджер',
-      'pet.blip.1': 'BLIP — проект в области коммуникационных приложений. Его направление — обмен сообщениями в локальной сети и исследование подходов к взаимодействию устройств без обязательной зависимости от централизованной облачной инфраструктуры.',
-      'pet.blip.2': 'В этом проекте меня интересуют сетевое взаимодействие, организация обмена сообщениями и построение программной системы, в которой локальная работа и контроль пользователя над средой имеют принципиальное значение.',
-      'pet.blip.3': 'BLIP отражает мой интерес к разработке не только пользовательских интерфейсов, но и системной логики, лежащей за ними.',
-      'pet.desk.status': 'Онлайн',
-      'pet.desk.hanko': '現行',
-      'pet.desk.tag': 'Музей рабочего места',
-      'pet.desk.1': 'THE DESK PROJECT — личный проект, посвящённый истории и эволюции моего рабочего пространства.',
-      'pet.desk.2': 'На протяжении нескольких лет оно постепенно менялось: от обычного ноутбука до полноценной рабочей станции. Менялось оборудование, организация пространства, подход к работе и даже мои собственные интересы. Со временем накопилось множество фотографий, каждая из которых сохранила отдельный момент этой истории.',
-      'pet.desk.3': 'Мне захотелось собрать их в одном месте и превратить обычный фотоархив в нечто большее — цифровую историю рабочего пространства, к которой можно возвращаться, дополнять её и наблюдать за её изменениями.',
-      'pet.desk.4': 'В этом проекте соединились моя любовь к технологиям, визуальному дизайну и привычка постоянно что-то улучшать. THE DESK PROJECT — не столько о компьютере и периферии, сколько о пространстве, которое постепенно становится отражением своего владельца.',
+      'pet.lead': 'Два продукта, которые сейчас развиваю дальше первой рабочей версии.',
+      'pet.zapp.status': 'В релизе', 'pet.zapp.hanko': '現行', 'pet.zapp.tag': 'Тихий клиент для zapret',
+      'pet.zapp.1': 'zapp — настольный клиент на Rust и Tauri для Windows. Он подбирает рабочую стратегию zapret под провайдера, держит её в фоне и показывает, живы ли YouTube и Discord.',
+      'pet.zapp.2': 'Вместо BAT-файлов и открытой консоли — одна кнопка, трей и раздельные обновления приложения, движка и стратегий.',
+      'pet.blip.status': 'Активный', 'pet.blip.hanko': '現行', 'pet.blip.tag': 'LAN-мессенджер',
+      'pet.blip.1': 'BLIP — пиринговый мессенджер для одной локальной сети или VPN. Текст, файлы, голос, видео и демонстрация экрана без облака, серверов и аккаунтов.',
+      'pet.blip.2': 'Стабильная линия — Electron Spark. Параллельно идёт бета на Rust и Tauri.',
       'contact.title': 'Контакт',
       'contact.lead': 'Открыт для обсуждений, коллабораций и просто хороших разговоров о софте. Если наши взгляды совпадают — <em>напиши</em>.',
       'graph.title': 'Граф',
@@ -214,9 +113,8 @@
       'graph.backlinks': 'Связано с', 'graph.tip.open': 'Открыть →',
       'graph.node.krwg': 'krwg', 'graph.node.home': 'Главная', 'graph.node.graph': 'Граф',
       'graph.node.bio': 'Биография', 'graph.node.pet': 'Избранные проекты', 'graph.node.posts': 'Посты', 'graph.node.contact': 'Контакт',
-      'graph.node.desk': 'THE DESK PROJECT',
-      'graph.node.metrika': 'Metrika', 'graph.node.cultiva': 'Cultiva', 'graph.node.blip': 'BLIP',
-      'graph.node.grbl': 'GRBL Writer', 'graph.node.tiver': 'Tiver', 'graph.node.jkeep': 'JKeep',
+      'graph.node.zapp': 'zapp', 'graph.node.blip': 'BLIP',
+      'graph.node.tiver': 'Tiver', 'graph.node.work': 'Когда я работаю',
       'posts.title': 'Посты',
       'posts.lead': 'Заметки из Telegraph — публикую сюда.',
       'posts.loading': 'Загрузка…',
@@ -225,17 +123,89 @@
       'posts.back': '← К постам',
       'posts.by': 'Автор',
       'posts.tag': 'Telegraph',
+      'posts.tagLocal': 'Заметка',
       'posts.openTelegraph': 'Открыть в Telegraph →',
-      'posts.error': 'Не удалось загрузить пост. Откройте в Telegraph или добавьте в posts-cache.json.'
+      'posts.openSource': 'Открыть сайт →',
+      'posts.error': 'Не удалось загрузить пост. Откройте в Telegraph или добавьте в posts-cache.json.',
+      'title.graph': 'Граф — krwg', 'title.bio': 'Биография — krwg',
+      'title.pet': 'Избранные проекты — krwg', 'title.posts': 'Посты — krwg', 'title.contact': 'Контакт — krwg'
+    },
+    ja: {
+      'nav.graph': 'グラフ', 'nav.home': 'ホーム', 'nav.bio': '自己紹介',
+      'nav.pet': 'プロジェクト', 'nav.contact': '連絡', 'nav.posts': '投稿',
+      'hero.label': '個人ページ',
+      'hero.sub': '学生。開発者。デスクトップアプリとツールを書いています。',
+      'hero.location': '所在地', 'hero.locationVal': 'モスクワ、ロシア',
+      'hero.age': '年齢', 'hero.status': 'ステータス', 'hero.statusVal': '学生 · 開発者',
+      'hero.shift': 'いつ働いている？',
+      'portrait.caption': '肖像 · Portrait',
+      'stack.label': 'スタック',
+      'stack.intro': 'プロジェクトを組み立て、保守するために使っている言語、シェル、ライブラリ、道具、IDE、作業環境。',
+      'stack.langs': '言語', 'stack.frameworks': 'スタック', 'stack.libs': 'ライブラリ',
+      'stack.tools': 'ユーティリティ', 'stack.ides': 'IDE', 'stack.os': 'OS',
+      'stack.langs.note': 'システム寄りのコード、画面、スクリプト、ローカルデータ。',
+      'stack.frameworks.note': 'デスクトップとウェブ。Tauri と Electron、React と Vite。',
+      'stack.libs.note': '通信、保存、描画、必要なところでのローカルモデル。',
+      'stack.tools.note': 'リポジトリ、CI、パッケージ、リリース前の画面確認。',
+      'stack.ides.note': '主な環境は Cursor。横に VS Code とシステムの端末。',
+      'stack.os.note': 'Linux、macOS、Windows で作業しています。',
+      'comments.title': 'ディスカッション',
+      'bio.title': '自己紹介',
+      'bio.h.about': '私について',
+      'bio.about.1': 'ソフトウェアを作っています。設計から画面、ローカルデータまで一気通貫で組み立てます。いまは zapp と BLIP を進めています。',
+      'bio.about.2': '毎日使えるデスクトップソフトを書いています。わかりやすい操作、自分のロジック、ユーザーの機械で何が起きているかの制御。',
+      'bio.h.bg': '背景',
+      'bio.bg.1': '2021年、友人と HTML/CSS で最初の SNS <a href="https://github.com/krwg/tiver" target="_blank" rel="noopener">Tiver</a> を作りました。その後は Python、Tkinter、ネットワーク、仮想化。',
+      'bio.bg.2': '2026年に開発へ戻り、やり方はより体系的になりました。Electron とローカルデータ、そのあと Rust と Tauri。土台は変わらず、デスクトップアプリ、ネットワーク、具体的な仕事のための道具です。',
+      'bio.t1': '最初のプロジェクト <a href="https://github.com/EZH001/Tiver" target="_blank" rel="noopener">Tiver</a> — 友人との SNS。HTML/CSS で半年。',
+      'bio.t2': 'Python、<strong>JKeep</strong>（Tkinter）、Telegram テーマ、ネットワークと仮想化。',
+      'bio.t3': '復帰。Electron、そのあと Rust と Tauri。いまは <a href="https://krwg.github.io/zapp/" target="_blank" rel="noopener">zapp</a> と <a href="https://krwg.github.io/blip/" target="_blank" rel="noopener">BLIP</a>。',
+      'pet.title': 'プロジェクト',
+      'pet.lead': '最初の動く版の先まで育てている、二つのプロダクト。',
+      'pet.zapp.status': 'リリース済', 'pet.zapp.hanko': '現行', 'pet.zapp.tag': '静かな zapret クライアント',
+      'pet.zapp.1': 'zapp は Rust と Tauri の Windows 向けデスクトップクライアントです。プロバイダに合う zapret 戦略を選び、裏で動かし続け、YouTube と Discord が生きているかを示します。',
+      'pet.zapp.2': 'BAT ファイルと開きっぱなしのコンソールの代わりに、一つのボタン、トレイ、アプリ・エンジン・戦略の独立した更新。',
+      'pet.blip.status': '開発中', 'pet.blip.hanko': '現行', 'pet.blip.tag': 'LAN メッセンジャー',
+      'pet.blip.1': 'BLIP は一つの LAN または VPN 向けの P2P メッセンジャーです。テキスト、ファイル、音声、映像、画面共有。クラウドもサーバーもアカウントもありません。',
+      'pet.blip.2': '安定版は Electron の Spark。並行して Rust と Tauri のベータが進んでいます。',
+      'graph.title': 'グラフ',
+      'graph.lead': 'サイトの地図。ノード、リンク、バックリンク。ドラッグ · 移動 · ズーム · クリック。',
+      'graph.legend.hub': 'krwg', 'graph.legend.page': 'ページ', 'graph.legend.note': 'ノート',
+      'graph.legend.project': 'プロジェクト',
+      'graph.backlinks': 'リンク元', 'graph.tip.open': '開く →',
+      'graph.node.krwg': 'krwg', 'graph.node.home': 'ホーム', 'graph.node.graph': 'グラフ',
+      'graph.node.bio': '自己紹介', 'graph.node.pet': 'プロジェクト', 'graph.node.posts': '投稿', 'graph.node.contact': '連絡',
+      'graph.node.zapp': 'zapp', 'graph.node.blip': 'BLIP',
+      'graph.node.tiver': 'Tiver', 'graph.node.work': '勤務時間',
+      'contact.title': '連絡',
+      'contact.lead': '議論、共同作業、ソフトウェアの話を歓迎します。考えが近いなら、<em>書いてください</em>。',
+      'posts.title': '投稿',
+      'posts.lead': 'Telegraph のノートをここに出しています。',
+      'posts.loading': '読み込み中…',
+      'posts.empty': 'まだ投稿はありません。',
+      'posts.readMore': '読む →',
+      'posts.back': '← 投稿一覧',
+      'posts.by': '著者',
+      'posts.tag': 'Telegraph',
+      'posts.tagLocal': 'ノート',
+      'posts.openTelegraph': 'Telegraph で開く →',
+      'posts.openSource': 'サイトを開く →',
+      'posts.error': '投稿を読み込めませんでした。Telegraph で開くか、posts-cache.json に追加してください。',
+      'title.graph': 'グラフ — krwg', 'title.bio': '自己紹介 — krwg',
+      'title.pet': 'プロジェクト — krwg', 'title.posts': '投稿 — krwg', 'title.contact': '連絡 — krwg'
     }
   };
 
   var COMMENT_SECTIONS = ['bio', 'graph', 'pet', 'posts', 'contact'];
+  var LANGS = ['ru', 'en', 'ja'];
   var html = document.documentElement;
   var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reducedMotion) html.setAttribute('data-reduced-motion', 'true');
 
-  function getLang() { return html.getAttribute('data-lang') === 'en' ? 'en' : 'ru'; }
+  function getLang() {
+    var lang = html.getAttribute('data-lang');
+    return LANGS.indexOf(lang) >= 0 ? lang : 'ru';
+  }
   function getTheme() { return html.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
 
   function applyI18n() {
@@ -247,7 +217,7 @@
       if (typeof val === 'string') el.innerHTML = val;
     });
     var langBtn = document.getElementById('langToggle');
-    if (langBtn) langBtn.textContent = lang === 'ru' ? 'RU' : 'EN';
+    if (langBtn) langBtn.textContent = lang.toUpperCase();
   }
 
   function setLang(lang) {
@@ -262,6 +232,7 @@
       window.krwgPostsRoute(getSubRoute());
     }
     loadGiscus(getRoute());
+    showPage(getRoute());
   }
 
   function setTheme(theme) {
@@ -279,15 +250,19 @@
     else html.setAttribute('data-theme', 'light');
 
     var l = localStorage.getItem('krwg-lang');
-    if (l === 'en' || l === 'ru') html.setAttribute('data-lang', l);
-    else html.setAttribute('data-lang', (navigator.language || 'en').toLowerCase().startsWith('ru') ? 'ru' : 'en');
+    if (LANGS.indexOf(l) >= 0) html.setAttribute('data-lang', l);
+    else {
+      var n = (navigator.language || 'en').toLowerCase();
+      html.setAttribute('data-lang', n.indexOf('ru') === 0 ? 'ru' : n.indexOf('ja') === 0 ? 'ja' : 'en');
+    }
     applyI18n();
   }
 
   initPrefs();
 
   document.getElementById('langToggle').addEventListener('click', function () {
-    setLang(getLang() === 'ru' ? 'en' : 'ru');
+    var i = LANGS.indexOf(getLang());
+    setLang(LANGS[(i + 1) % LANGS.length]);
   });
   document.getElementById('themeToggle').addEventListener('click', function () {
     setTheme(getTheme() === 'dark' ? 'light' : 'dark');
@@ -314,6 +289,7 @@
     });
   });
 
+  window.krwgGetLang = getLang;
   window.krwgGraphLabel = function (key) {
     var lang = getLang();
     return (I18N[lang] && I18N[lang][key]) || (I18N.en && I18N.en[key]) || key;
@@ -340,14 +316,10 @@
     return parseHash().sub;
   }
 
-  var PAGE_TITLES = {
-    home: 'krwg — アイダ ミール',
-    graph: 'Граф — krwg',
-    bio: 'Биография — krwg',
-    pet: 'Избранные проекты — krwg',
-    posts: 'Посты — krwg',
-    contact: 'Контакт — krwg'
-  };
+  function pageTitle(route) {
+    if (route === 'home') return 'krwg — アイダ ミール';
+    return window.krwgGraphLabel('title.' + route);
+  }
 
   function showPage(route) {
     document.querySelectorAll('.page-view').forEach(function (p) {
@@ -360,7 +332,8 @@
         });
       }
     });
-    document.title = PAGE_TITLES[route] || PAGE_TITLES.home;
+    document.title = pageTitle(route);
+    if (route !== getRoute()) return;
     window.scrollTo(0, 0);
   }
 

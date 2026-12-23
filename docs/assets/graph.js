@@ -31,21 +31,18 @@
       { id: 'posts', group: 'post', hash: '#posts', r: 5.2, labelKey: 'graph.node.posts' },
       { id: 'contact', group: 'page', hash: '#contact', r: 5.2, labelKey: 'graph.node.contact' },
       { id: 'graph', group: 'page', hash: '#graph', r: 5.2, labelKey: 'graph.node.graph' },
-      { id: 'desk', group: 'project', hash: 'https://krwg.github.io/deskproject/', external: true, r: 6, labelKey: 'graph.node.desk' },
-      { id: 'metrika', group: 'project', hash: 'https://github.com/krwg/metrika', external: true, r: 5.5, labelKey: 'graph.node.metrika' },
-      { id: 'cultiva', group: 'project', hash: 'https://github.com/krwg/cultiva', external: true, r: 5.5, labelKey: 'graph.node.cultiva' },
-      { id: 'blip', group: 'project', hash: 'https://github.com/krwg/blip', external: true, r: 5.5, labelKey: 'graph.node.blip' },
-      { id: 'grbl', group: 'project', hash: 'https://github.com/krwg/grbl-writer', external: true, r: 5, labelKey: 'graph.node.grbl' },
+      { id: 'zapp', group: 'project', hash: 'https://krwg.github.io/zapp/', external: true, r: 6, labelKey: 'graph.node.zapp' },
+      { id: 'blip', group: 'project', hash: 'https://krwg.github.io/blip/', external: true, r: 5.5, labelKey: 'graph.node.blip' },
       { id: 'tiver', group: 'note', hash: 'https://github.com/krwg/tiver', external: true, r: 4.5, labelKey: 'graph.node.tiver' },
-      { id: 'jkeep', group: 'note', hash: 'https://github.com/krwg', external: true, r: 4, labelKey: 'graph.node.jkeep' }
+      { id: 'work', group: 'note', hash: 'https://krwg.github.io/when-i-work/', external: true, r: 4.2, labelKey: 'graph.node.work' }
     ];
     var edges = [
       ['krwg', 'home'], ['krwg', 'bio'], ['krwg', 'pet'], ['krwg', 'posts'], ['krwg', 'contact'], ['krwg', 'graph'],
-      ['pet', 'metrika'], ['pet', 'cultiva'], ['pet', 'blip'], ['pet', 'desk'],
-      ['bio', 'tiver'], ['bio', 'jkeep'], ['bio', 'cultiva'], ['bio', 'metrika'], ['bio', 'grbl'], ['bio', 'desk'],
-      ['posts', 'krwg'], ['posts', 'desk'], ['posts', 'metrika'],
-      ['home', 'desk'],
-      ['graph', 'home'], ['graph', 'bio'], ['graph', 'pet'], ['graph', 'posts'], ['graph', 'contact'], ['graph', 'desk']
+      ['pet', 'zapp'], ['pet', 'blip'],
+      ['bio', 'tiver'], ['bio', 'zapp'], ['bio', 'blip'],
+      ['posts', 'krwg'],
+      ['home', 'work'],
+      ['graph', 'home'], ['graph', 'bio'], ['graph', 'pet'], ['graph', 'posts'], ['graph', 'contact']
     ];
     nodes.forEach(function (n) { n.label = t(n.labelKey); });
     return { nodes: nodes, edges: edges };

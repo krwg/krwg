@@ -254,6 +254,22 @@ nav a:hover::after, nav a.is-active::after { width: 100%; }
   letter-spacing: 0.02em;
 }
 
+.hero-shift {
+  display: inline-block;
+  margin-top: 28px;
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--fg-dim);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.hero-shift:hover {
+  color: var(--fg);
+  border-color: var(--accent);
+}
+
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    SECTIONS
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
@@ -540,7 +556,27 @@ html[data-reduced-motion="true"] .portrait-petal { animation: none; }
   font-size: 14px;
   color: var(--fg-dim);
   margin-bottom: 24px;
-  max-width: 52ch;
+  max-width: 68ch;
+  line-height: 1.7;
+}
+
+.stack-group + .stack-group { margin-top: 28px; }
+
+.stack-group-title {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fg-light);
+  margin-bottom: 8px;
+}
+
+.stack-group-note {
+  font-size: 13px;
+  color: var(--fg-dim);
+  margin: 0 0 12px;
+  max-width: 68ch;
+  line-height: 1.6;
 }
 
 .stack-badges { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }

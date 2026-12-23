@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Shippori+Mincho:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/krwg.css?v=20261103b">
+<link rel="stylesheet" href="assets/krwg.css?v=20261224e">
 <script src="assets/giscus-config.js"></script>
 <script>
 (function(){
@@ -25,8 +25,11 @@
   if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);
   else if(window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark');
   var l=localStorage.getItem('krwg-lang');
-  if(l==='en'||l==='ru')document.documentElement.setAttribute('data-lang',l);
-  else document.documentElement.setAttribute('data-lang',(navigator.language||'en').toLowerCase().startsWith('ru')?'ru':'en');
+  if(l==='en'||l==='ru'||l==='ja')document.documentElement.setAttribute('data-lang',l);
+  else {
+    var n=(navigator.language||'en').toLowerCase();
+    document.documentElement.setAttribute('data-lang', n.indexOf('ru')===0?'ru': n.indexOf('ja')===0?'ja':'en');
+  }
 })();
 </script>
 </head>
@@ -70,7 +73,7 @@
     <div class="hero-label" data-i18n="hero.label">Личная страница</div>
     <h1>アイダ ミール<br><em>krwg</em></h1>
     <p class="hero-sub" data-i18n="hero.sub">
-      Студент. Соло-разработчик. Строю софт, который работает без разрешения облака.
+      Студент. Разработчик. Пишу настольные приложения и инструменты.
     </p>
     <div class="hero-meta">
       <div class="hero-meta-item">
@@ -83,9 +86,10 @@
       </div>
       <div class="hero-meta-item">
         <span class="hero-meta-label" data-i18n="hero.status">Статус</span>
-        <span class="hero-meta-value" data-i18n="hero.statusVal">Студент · Хобби-разработчик</span>
+        <span class="hero-meta-value" data-i18n="hero.statusVal">Студент · Разработчик</span>
       </div>
     </div>
+    <a class="hero-shift" href="https://krwg.github.io/when-i-work/" target="_blank" rel="noopener" data-i18n="hero.shift">Когда я работаю?</a>
   </div>
 </section>
 </div>
@@ -150,76 +154,14 @@
     <div class="bio-text">
       <section class="bio-chapter">
         <h3 class="bio-chapter-title" data-i18n="bio.h.about">Обо мне</h3>
-        <p data-i18n="bio.about.1">Я разработчик программного обеспечения, создающий собственные приложения, инструменты и программные системы. Мой основной интерес — полный цикл разработки: от идеи и проектирования архитектуры до реализации интерфейса, организации хранения данных и интеграции отдельных компонентов в единую систему.</p>
-        <p data-i18n="bio.about.2">Я рассматриваю программирование не только как написание кода, но и как инструмент решения задач. Мне интересно разбираться в устройстве технологий, самостоятельно исследовать возможные подходы и создавать программное обеспечение, которое можно использовать в реальной работе, развивать и адаптировать под конкретные потребности.</p>
+        <p data-i18n="bio.about.1">Я разработчик программного обеспечения: собираю приложения и инструменты от архитектуры до интерфейса и локальных данных. Сейчас веду zapp и BLIP.</p>
+        <p data-i18n="bio.about.2">Пишу настольный софт, с которым можно работать каждый день: понятный интерфейс, своя логика, контроль над тем, что происходит на машине пользователя.</p>
       </section>
 
       <section class="bio-chapter">
-        <h3 class="bio-chapter-title" data-i18n="bio.h.start">С чего всё началось</h3>
-        <p data-i18n="bio.start.1">Мой интерес к компьютерам появился раньше, чем сформировалось конкретное направление в разработке. Изначально меня привлекала возможность исследовать программную среду, изменять её под себя, разбираться в сетях и виртуальных машинах, экспериментировать с настройками и понимать, как устроены системы изнутри.</p>
-        <p data-i18n="bio.start.2">В 2021 году этот интерес перерос в первый проект — <strong>Tiver</strong>, социальную сеть, которую мы с другом начали разрабатывать на чистых HTML, CSS и без знания JavaScript. Работа над первой версией продолжалась около шести месяцев. Однако, к сожалению, как бывает нередко, проекты забрасываются. Сейчас её первая версия лежит по адресу <a href="https://github.com/EZH001/Tiver" target="_blank" rel="noopener">EZH001/Tiver</a>, а модернизированная, её современная версия <a href="https://github.com/krwg/tiver" target="_blank" rel="noopener">krwg/tiver</a> уже была сделана мной. Сейчас это больше витринный экспонат, напоминающий о первом проекте.</p>
-        <p data-i18n="bio.start.3">Tiver стал для меня важным этапом: я увидел, что программирование позволяет не просто изменять существующие решения, но и создавать собственные продукты с нуля. Идея, которая раньше существовала только в голове, могла постепенно превращаться в работающий интерфейс и функциональную систему.</p>
-        <p data-i18n="bio.start.4">После этого я продолжил изучать Python, создавать небольшие проекты, экспериментировать с Tkinter и разрабатывать собственные темы для Telegram. Параллельно углублялся в сетевые технологии и виртуализацию. Одним из моих проектов стал <strong>JKeep</strong> — приложение на Tkinter.</p>
-        <p data-i18n="bio.start.5">В определённый момент учёба и другие обязательства отодвинули личную разработку на второй план. Однако интерес к созданию программного обеспечения сохранился.</p>
-      </section>
-
-      <section class="bio-chapter">
-        <h3 class="bio-chapter-title" data-i18n="bio.h.return">Возвращение к разработке</h3>
-        <p data-i18n="bio.return.1">В апреле 2026 года я вернулся к активной работе над собственными проектами. На этот раз мой подход стал более системным: вместо отдельных экспериментов я начал уделять больше внимания архитектуре, структуре приложений, организации данных, расширяемости и долгосрочному развитию программных продуктов.</p>
-        <p data-i18n="bio.return.2">Одним из первых проектов этого этапа стала <a href="https://github.com/krwg/cultiva" target="_blank" rel="noopener">Cultiva</a> — офлайн-трекер привычек, построенный вокруг идеи последовательного развития. Работа над ним помогла мне углубиться в JavaScript и Electron, а также продумать структуру приложения, локальное хранение данных и возможность расширения функциональности через плагины.</p>
-        <p data-i18n="bio.return.3">Сегодня я рассматриваю каждый новый проект не только как возможность реализовать очередную идею, но и как способ лучше разобраться в инженерных задачах, проверить архитектурные решения и расширить собственный технический опыт.</p>
-      </section>
-
-      <section class="bio-chapter">
-        <h3 class="bio-chapter-title" data-i18n="bio.h.work">Чем я занимаюсь</h3>
-        <p data-i18n="bio.work.1">Моя работа не ограничивается одним типом приложений. Мне интересно разрабатывать как небольшие специализированные инструменты, так и более сложные системы с несколькими взаимосвязанными модулями.</p>
-        <p data-i18n="bio.work.2">В моём опыте — разработка приложений для настольных систем, работа с локальными базами данных, проектирование интерфейсов, создание инструментов автоматизации и реализация функциональности, ориентированной на конкретные практические задачи.</p>
-        <p data-i18n="bio.work.3">Отдельное направление — программное обеспечение для физических устройств. Например, я самостоятельно разрабатывал инструмент для подготовки текста и изображений к выводу на графический плоттер <a href="https://github.com/krwg/grbl-writer" target="_blank" rel="noopener">grbl-writer</a>: преобразования исходного содержимого в векторные траектории, пригодные для дальнейшего воспроизведения устройством. В рамках этого направления я также экспериментировал с созданием собственных шрифтов, в том числе с особенностями начертания, важными для воспроизведения текста плоттером.</p>
-        <p data-i18n="bio.work.4">Мне интересны задачи, в которых программная логика должна учитывать не только цифровое представление данных, но и результат физического действия: движение механизма, траекторию инструмента или особенности оборудования.</p>
-        <p data-i18n="bio.work.5">Другой важный вектор — разработка бизнес-систем. Я занимаюсь созданием собственной ERP-системы <a href="https://github.com/krwg/metrika" target="_blank" rel="noopener">Metrika</a>, проектируя прикладные модули, структуру данных, права доступа, рабочие процессы и взаимодействие компонентов. Здесь меня привлекает возможность самостоятельно разобраться в предметной области и построить программный инструмент, соответствующий реальным процессам, а не пытаться подогнать любую задачу под заранее заданную модель.</p>
-      </section>
-
-      <section class="bio-chapter">
-        <h3 class="bio-chapter-title" data-i18n="bio.h.approach">Инженерный подход</h3>
-        <p data-i18n="bio.approach.intro">В своих проектах я придерживаюсь нескольких принципов.</p>
-        <div class="bio-principles">
-          <div class="bio-principle">
-            <h4 data-i18n="bio.pr1.t">Самостоятельность в разработке</h4>
-            <p data-i18n="bio.pr1.d">Мне важно понимать, как устроено создаваемое программное обеспечение. Я стремлюсь самостоятельно проходить основные этапы разработки, разбираться в технических ограничениях и принимать архитектурные решения осознанно.</p>
-          </div>
-          <div class="bio-principle">
-            <h4 data-i18n="bio.pr2.t">Архитектура как основа развития</h4>
-            <p data-i18n="bio.pr2.d">Работающий прототип — лишь начало. При развитии проекта необходимо учитывать структуру данных, границы между модулями, права доступа, расширяемость и последствия новых технических решений.</p>
-          </div>
-          <div class="bio-principle">
-            <h4 data-i18n="bio.pr3.t">Приватность и локальная работа</h4>
-            <p data-i18n="bio.pr3.d">Я отдаю предпочтение решениям, которые предоставляют пользователю контроль над собственными данными и не требуют облачной инфраструктуры там, где без неё можно обойтись. По возможности я избегаю ненужной телеметрии и обязательных подписок как основы работы приложения.</p>
-          </div>
-          <div class="bio-principle">
-            <h4 data-i18n="bio.pr4.t">Внимание к интерфейсу</h4>
-            <p data-i18n="bio.pr4.d">Функциональность должна сопровождаться понятным взаимодействием. Интерфейс, логика приложения и внутренняя организация данных для меня являются частями одного продукта, а не независимыми задачами.</p>
-          </div>
-          <div class="bio-principle">
-            <h4 data-i18n="bio.pr5.t">Открытость и практическая ценность</h4>
-            <p data-i18n="bio.pr5.d">Мне близка идея программного обеспечения, которое можно изучать, развивать и адаптировать под собственные потребности. При этом техническая сложность сама по себе не является целью: важнее, какую задачу решает продукт и насколько последовательно он реализован.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="bio-chapter">
-        <h3 class="bio-chapter-title" data-i18n="bio.h.tech">Технологии и развитие</h3>
-        <p data-i18n="bio.tech.1">В своей текущей работе я использую JavaScript, TypeScript, Python, HTML и CSS. Для разработки настольных приложений применяю Electron, а для локального хранения данных — SQLite.</p>
-        <p data-i18n="bio.tech.2">Сейчас я расширяю технический кругозор в направлении Rust и Tauri, изучаю подходы к построению приложений с использованием этих технологий, а также исследую RAG, локальные большие языковые модели и принципы устройства LLM.</p>
-        <p data-i18n="bio.tech.3">Мне интересно не просто интегрировать готовые инструменты, но и понимать их внутреннюю механику: как организована обработка данных, как компоненты взаимодействуют друг с другом, какие ограничения определяют архитектуру и где проходят границы применимости выбранного решения.</p>
-        <p data-i18n="bio.tech.4">Я рассматриваю развитие технических навыков как непрерывный процесс. Новые языки и инструменты для меня — не самоцель, а средства, которые помогают решать более широкий круг задач и выбирать подходящую технологию под конкретный проект.</p>
-      </section>
-
-      <section class="bio-chapter">
-        <h3 class="bio-chapter-title" data-i18n="bio.h.future">Куда я двигаюсь</h3>
-        <p data-i18n="bio.future.1">Моя долгосрочная цель — создавать собственные программные продукты и развивать их в устойчивые, взаимосвязанные решения. Я хочу продолжать углубляться в архитектуру программных систем и расширять опыт разработки приложений, которые решают реальные пользовательские и бизнес-задачи.</p>
-        <p data-i18n="bio.future.2">В перспективе я рассматриваю создание собственного бизнеса. Это может быть развитие собственных программных продуктов или разработка специализированного программного обеспечения для предприятий и других сфер деятельности.</p>
-        <p data-i18n="bio.future.3">Мне интересно находиться на пересечении инженерии и практики: изучать реальные процессы, находить в них задачи, которые можно решить программными средствами, и создавать инструменты, которые делают работу понятнее, удобнее и эффективнее.</p>
-        <p data-i18n="bio.future.4">Мой ориентир — самостоятельно создавать программное обеспечение, устройство которого я понимаю, назначение которого могу объяснить, а развитие которого не заканчивается на первой работающей версии.</p>
+        <h3 class="bio-chapter-title" data-i18n="bio.h.bg">Бэкграунд</h3>
+        <p data-i18n="bio.bg.1">В 2021 году начал с <a href="https://github.com/krwg/tiver" target="_blank" rel="noopener">Tiver</a> — первой социальной сети на HTML/CSS вместе с другом. Потом Python, Tkinter, сети и виртуализация.</p>
+        <p data-i18n="bio.bg.2">В 2026 вернулся к разработке уже системнее: Electron, локальные данные, затем Rust и Tauri. Фон остался прежним — настольные приложения, сети и инструменты под конкретную задачу.</p>
       </section>
     </div>
     <aside class="bio-timeline">
@@ -250,30 +192,99 @@
           <div class="timeline-year">2026</div>
         </div>
         <div class="timeline-text" data-i18n="bio.t3">
-          Возвращение. <a href="https://github.com/krwg/cultiva" target="_blank" rel="noopener">Cultiva</a>,
-          <a href="https://github.com/krwg/metrika" target="_blank" rel="noopener">Metrika</a>,
-          <a href="https://github.com/krwg/blip" target="_blank" rel="noopener">BLIP</a>,
-          Rust, Tauri, локальный AI.
+          Возвращение. Electron, затем Rust и Tauri.
+          Сейчас — <a href="https://krwg.github.io/zapp/" target="_blank" rel="noopener">zapp</a>
+          и <a href="https://krwg.github.io/blip/" target="_blank" rel="noopener">BLIP</a>.
         </div>
       </div>
     </aside>
   </div>
   <div class="stack-block reveal">
     <div class="stack-label" data-i18n="stack.label">Стек</div>
-    <p class="stack-intro" data-i18n="stack.intro">Технологии в ежедневной ротации — бейджи GitHub shields.</p>
-    <div class="stack-badges">
-      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" loading="lazy">
-      <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" loading="lazy">
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" loading="lazy">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" loading="lazy">
-      <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" loading="lazy">
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" loading="lazy">
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" loading="lazy">
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" loading="lazy">
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" loading="lazy">
-      <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" loading="lazy">
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" loading="lazy">
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" loading="lazy">
+    <p class="stack-intro" data-i18n="stack.intro">Чем собираю и сопровождаю проекты: языки, оболочки, библиотеки, утилиты, IDE и рабочие ОС.</p>
+
+    <div class="stack-group">
+      <div class="stack-group-title" data-i18n="stack.langs">Языки</div>
+      <p class="stack-group-note" data-i18n="stack.langs.note">Системный код, интерфейсы, скрипты и локальные данные.</p>
+      <div class="stack-badges">
+        <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" loading="lazy">
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" loading="lazy">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" loading="lazy">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" loading="lazy">
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" loading="lazy">
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" loading="lazy">
+        <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" loading="lazy">
+        <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" loading="lazy">
+        <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" loading="lazy">
+        <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" loading="lazy">
+      </div>
+    </div>
+
+    <div class="stack-group">
+      <div class="stack-group-title" data-i18n="stack.frameworks">Стек</div>
+      <p class="stack-group-note" data-i18n="stack.frameworks.note">Десктоп, веб и сборка: Tauri и Electron рядом с React и Vite.</p>
+      <div class="stack-badges">
+        <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" loading="lazy">
+        <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" loading="lazy">
+        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" loading="lazy">
+        <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" loading="lazy">
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" loading="lazy">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" loading="lazy">
+        <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" loading="lazy">
+        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA" loading="lazy">
+      </div>
+    </div>
+
+    <div class="stack-group">
+      <div class="stack-group-title" data-i18n="stack.libs">Библиотеки</div>
+      <p class="stack-group-note" data-i18n="stack.libs.note">Сеть, хранение, рендер и локальные модели в тех проектах, где это нужно.</p>
+      <div class="stack-badges">
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" loading="lazy">
+        <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC" loading="lazy">
+        <img src="https://img.shields.io/badge/Tokio-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Tokio" loading="lazy">
+        <img src="https://img.shields.io/badge/Serde-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Serde" loading="lazy">
+        <img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL" loading="lazy">
+        <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" loading="lazy">
+        <img src="https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Tkinter" loading="lazy">
+        <img src="https://img.shields.io/badge/Marked-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Marked" loading="lazy">
+      </div>
+    </div>
+
+    <div class="stack-group">
+      <div class="stack-group-title" data-i18n="stack.tools">Утилиты</div>
+      <p class="stack-group-note" data-i18n="stack.tools.note">Репозитории, CI, пакеты и проверка интерфейса перед релизом.</p>
+      <div class="stack-badges">
+        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" loading="lazy">
+        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" loading="lazy">
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" loading="lazy">
+        <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages" loading="lazy">
+        <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" loading="lazy">
+        <img src="https://img.shields.io/badge/Cargo-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Cargo" loading="lazy">
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" loading="lazy">
+        <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" loading="lazy">
+        <img src="https://img.shields.io/badge/oxlint-000000?style=for-the-badge&logo=oxc&logoColor=white" alt="oxlint" loading="lazy">
+      </div>
+    </div>
+
+    <div class="stack-group">
+      <div class="stack-group-title" data-i18n="stack.ides">IDE</div>
+      <p class="stack-group-note" data-i18n="stack.ides.note">Основная среда — Cursor, рядом VS Code и системный терминал.</p>
+      <div class="stack-badges">
+        <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" loading="lazy">
+        <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" loading="lazy">
+        <img src="https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge&logo=windowsterminal&logoColor=white" alt="Windows Terminal" loading="lazy">
+      </div>
+    </div>
+
+    <div class="stack-group">
+      <div class="stack-group-title" data-i18n="stack.os">ОС</div>
+      <p class="stack-group-note" data-i18n="stack.os.note">Рабочие машины: Linux, macOS и Windows.</p>
+      <div class="stack-badges">
+        <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" loading="lazy">
+        <img src="https://img.shields.io/badge/Manjaro-35BF5C?style=for-the-badge&logo=manjaro&logoColor=white" alt="Manjaro" loading="lazy">
+        <img src="https://img.shields.io/badge/macOS_12-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 12" loading="lazy">
+        <img src="https://img.shields.io/badge/Windows_10%2F11-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11" loading="lazy">
+      </div>
     </div>
   </div>
 </div>
@@ -289,28 +300,26 @@
     <span class="section-num">02</span>
     <h2 class="section-title" data-i18n="pet.title">Избранные проекты</h2>
   </div>
-  <p class="pet-lead reveal" data-i18n="pet.lead">Проекты, в которых я проверяю архитектурные решения и развиваю продукты за пределами первой рабочей версии.</p>
+  <p class="pet-lead reveal" data-i18n="pet.lead">Два продукта, которые сейчас развиваю дальше первой рабочей версии.</p>
 
   <div class="projects-grid reveal">
     <article class="project-card project-card--wa">
       <span class="project-mark" aria-hidden="true">一</span>
       <div class="project-card-inner">
         <div class="project-head">
-          <span class="project-hanko" data-i18n="pet.metrika.hanko">開発</span>
-          <span class="project-status" data-i18n="pet.metrika.status">В разработке</span>
+          <span class="project-hanko project-hanko--live" data-i18n="pet.zapp.hanko">現行</span>
+          <span class="project-status" data-i18n="pet.zapp.status">В релизе</span>
         </div>
-        <h3 class="project-name">Metrika</h3>
-        <p class="project-reading" aria-hidden="true">メトリカ</p>
-        <p class="project-tagline" data-i18n="pet.metrika.tag">ERP-система</p>
+        <h3 class="project-name">zapp</h3>
+        <p class="project-reading" aria-hidden="true">ザップ</p>
+        <p class="project-tagline" data-i18n="pet.zapp.tag">Тихий клиент для zapret</p>
         <div class="project-desc">
-          <p data-i18n="pet.metrika.1">Metrika — мой проект в области автоматизации бизнес-процессов. Я разрабатываю его как локальную систему для управления различными аспектами деятельности организации.</p>
-          <p data-i18n="pet.metrika.2">В основе проекта лежат настольное приложение на Electron и локальная база данных SQLite. Архитектура предусматривает разделение данных организаций, пользовательские роли и разграничение доступа к операциям.</p>
-          <p data-i18n="pet.metrika.3">Система развивается в направлении управления складом, номенклатурой, поставками, сборкой, продажами, документами и взаимодействием с контрагентами. Важная часть работы — не только реализация отдельных функций, но и проектирование связей между сущностями, документами, рабочими интерфейсами и бизнес-процессами.</p>
-          <p data-i18n="pet.metrika.4">Metrika для меня — возможность изучать и применять на практике принципы построения прикладных информационных систем: от модели данных и прав доступа до пользовательских рабочих мест и интеграционных механизмов.</p>
+          <p data-i18n="pet.zapp.1">zapp — настольный клиент на Rust и Tauri для Windows. Он подбирает рабочую стратегию zapret под провайдера, держит её в фоне и показывает, живы ли YouTube и Discord.</p>
+          <p data-i18n="pet.zapp.2">Вместо BAT-файлов и открытой консоли — одна кнопка, трей и раздельные обновления приложения, движка и стратегий.</p>
         </div>
-        <div class="project-meta">Electron · SQLite · ERP</div>
-        <a href="https://github.com/krwg/metrika" class="project-link" target="_blank" rel="noopener">
-          GitHub
+        <div class="project-meta">Rust · Tauri · React · Windows</div>
+        <a href="https://krwg.github.io/zapp/" class="project-link" target="_blank" rel="noopener">
+          Site
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
       </div>
@@ -320,72 +329,21 @@
       <span class="project-mark" aria-hidden="true">二</span>
       <div class="project-card-inner">
         <div class="project-head">
-          <span class="project-hanko project-hanko--live" data-i18n="pet.cultiva.hanko">現行</span>
-          <span class="project-status" data-i18n="pet.cultiva.status">Активный</span>
-        </div>
-        <h3 class="project-name">Cultiva</h3>
-        <p class="project-reading" aria-hidden="true">カルティヴァ</p>
-        <p class="project-tagline" data-i18n="pet.cultiva.tag">Офлайн-трекер привычек</p>
-        <div class="project-desc">
-          <p data-i18n="pet.cultiva.1">Cultiva — приложение для отслеживания привычек, в котором акцент сделан на локальном хранении данных, последовательности и долгосрочном использовании.</p>
-          <p data-i18n="pet.cultiva.2">Проект строится вокруг идеи постепенного развития: пользователь наблюдает за собственным прогрессом, а приложение представляет его как последовательный процесс, а не набор изолированных отметок.</p>
-          <p data-i18n="pet.cultiva.3">Помимо основной функциональности, я уделяю внимание расширяемости приложения и возможности развития через плагины. Для меня Cultiva — не просто утилита для привычек, но и площадка для работы с архитектурой настольного приложения, пользовательским опытом и модульным подходом к разработке.</p>
-        </div>
-        <div class="project-meta">Electron · JavaScript · Offline-first</div>
-        <a href="https://github.com/krwg/cultiva" class="project-link" target="_blank" rel="noopener">
-          GitHub
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-    </article>
-
-    <article class="project-card project-card--wa">
-      <span class="project-mark" aria-hidden="true">三</span>
-      <div class="project-card-inner">
-        <div class="project-head">
-          <span class="project-hanko" data-i18n="pet.blip.hanko">開発</span>
-          <span class="project-status" data-i18n="pet.blip.status">В разработке</span>
+          <span class="project-hanko project-hanko--live" data-i18n="pet.blip.hanko">現行</span>
+          <span class="project-status" data-i18n="pet.blip.status">Активный</span>
         </div>
         <h3 class="project-name">BLIP</h3>
         <p class="project-reading" aria-hidden="true">ブリップ</p>
-        <p class="project-tagline" data-i18n="pet.blip.tag">Локальный мессенджер</p>
+        <p class="project-tagline" data-i18n="pet.blip.tag">LAN-мессенджер</p>
         <div class="project-desc">
-          <p data-i18n="pet.blip.1">BLIP — проект в области коммуникационных приложений. Его направление — обмен сообщениями в локальной сети и исследование подходов к взаимодействию устройств без обязательной зависимости от централизованной облачной инфраструктуры.</p>
-          <p data-i18n="pet.blip.2">В этом проекте меня интересуют сетевое взаимодействие, организация обмена сообщениями и построение программной системы, в которой локальная работа и контроль пользователя над средой имеют принципиальное значение.</p>
-          <p data-i18n="pet.blip.3">BLIP отражает мой интерес к разработке не только пользовательских интерфейсов, но и системной логики, лежащей за ними.</p>
+          <p data-i18n="pet.blip.1">BLIP — пиринговый мессенджер для одной локальной сети или VPN. Текст, файлы, голос, видео и демонстрация экрана без облака, серверов и аккаунтов.</p>
+          <p data-i18n="pet.blip.2">Стабильная линия — Electron Spark. Параллельно идёт бета на Rust и Tauri.</p>
         </div>
-        <div class="project-meta">Electron · WebRTC · LAN</div>
-        <a href="https://github.com/krwg/blip" class="project-link" target="_blank" rel="noopener">
-          GitHub
+        <div class="project-meta">Electron · Tauri · Rust · WebRTC</div>
+        <a href="https://krwg.github.io/blip/" class="project-link" target="_blank" rel="noopener">
+          Site
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
-      </div>
-    </article>
-
-    <article class="project-card project-card--wa">
-      <span class="project-mark" aria-hidden="true">四</span>
-      <div class="project-card-inner">
-        <div class="project-head">
-          <span class="project-hanko project-hanko--live" data-i18n="pet.desk.hanko">現行</span>
-          <span class="project-status" data-i18n="pet.desk.status">Онлайн</span>
-        </div>
-        <h3 class="project-name">THE DESK PROJECT</h3>
-        <p class="project-reading" aria-hidden="true">デスク</p>
-        <p class="project-tagline" data-i18n="pet.desk.tag">Музей рабочего места</p>
-        <div class="project-desc">
-          <p data-i18n="pet.desk.1">THE DESK PROJECT — личный проект, посвящённый истории и эволюции моего рабочего пространства.</p>
-          <p data-i18n="pet.desk.2">На протяжении нескольких лет оно постепенно менялось: от обычного ноутбука до полноценной рабочей станции. Менялось оборудование, организация пространства, подход к работе и даже мои собственные интересы. Со временем накопилось множество фотографий, каждая из которых сохранила отдельный момент этой истории.</p>
-          <p data-i18n="pet.desk.3">Мне захотелось собрать их в одном месте и превратить обычный фотоархив в нечто большее — цифровую историю рабочего пространства, к которой можно возвращаться, дополнять её и наблюдать за её изменениями.</p>
-          <p data-i18n="pet.desk.4">В этом проекте соединились моя любовь к технологиям, визуальному дизайну и привычка постоянно что-то улучшать. THE DESK PROJECT — не столько о компьютере и периферии, сколько о пространстве, которое постепенно становится отражением своего владельца.</p>
-        </div>
-        <div class="project-meta">React · Three.js · Vite</div>
-        <div class="project-links">
-          <a href="https://krwg.github.io/deskproject/" class="project-link" target="_blank" rel="noopener">
-            Site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="https://github.com/krwg/deskproject" class="project-link project-link--ghost" target="_blank" rel="noopener">GitHub</a>
-        </div>
       </div>
     </article>
   </div>
@@ -442,10 +400,10 @@
         <span class="contact-link-value">github.com/krwg</span>
         <span class="contact-link-arrow">→</span>
       </a>
-      <a href="mailto:getfloke@icloud.com" class="contact-link">
+      <a href="mailto:itskrwg@icloud.com" class="contact-link">
         <span class="contact-link-num">02</span>
         <span class="contact-link-label">Email</span>
-        <span class="contact-link-value">getfloke@icloud.com</span>
+        <span class="contact-link-value">itskrwg@icloud.com</span>
         <span class="contact-link-arrow">→</span>
       </a>
     </div>
@@ -465,9 +423,9 @@
 </footer>
 </div>
 
-<script src="assets/sakura-bg.js?v=20261103b"></script>
-<script src="assets/posts.js?v=20261103b"></script>
-<script src="assets/graph.js?v=20261103b"></script>
-<script src="assets/krwg.js?v=20261103b"></script>
+<script src="assets/sakura-bg.js?v=20261224e"></script>
+<script src="assets/posts.js?v=20261224e"></script>
+<script src="assets/graph.js?v=20261224e"></script>
+<script src="assets/krwg.js?v=20261224e"></script>
 </body>
 </html>
