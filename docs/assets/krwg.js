@@ -231,7 +231,7 @@
     if (getRoute() === 'posts' && window.krwgPostsRoute) {
       window.krwgPostsRoute(getSubRoute());
     }
-    loadGiscus(getRoute());
+    loadGiscus(getRoute(), true);
     showPage(getRoute());
   }
 
@@ -240,7 +240,7 @@
     localStorage.setItem('krwg-theme', theme);
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.content = theme === 'dark' ? '#121110' : '#faf9f7';
-    loadGiscus(getRoute());
+    loadGiscus(getRoute(), true);
   }
 
   function initPrefs() {
@@ -425,19 +425,33 @@
       '</div>';
   }
 
-  function loadGiscus(term) {
+  function clearGiscusWidgets() {
+    document.querySelectorAll('script[src="https://giscus.app/client.js"]').forEach(function (el) {
+      el.remove();
+    });
+    document.querySelectorAll('.giscus').forEach(function (el) {
+      el.remove();
+    });
+    document.querySelectorAll('.giscus-mount').forEach(function (el) {
+      el.innerHTML = '';
+    });
+  }
+
+  function loadGiscus(term, force) {
     if (!term || COMMENT_SECTIONS.indexOf(term) < 0) return;
     var wrap = document.querySelector('.page-view.is-active .giscus-mount[data-giscus-term="' + term + '"]');
     if (!wrap) return;
-    if (giscusLoadedFor === term && wrap.querySelector('iframe')) return;
+    if (!force && giscusLoadedFor === term && wrap.querySelector('.giscus-frame')) return;
 
     giscusLoadedFor = term;
-    wrap.innerHTML = '';
+    clearGiscusWidgets();
 
     resolveCategoryId().then(function (catId) {
+      var activeWrap = document.querySelector('.page-view.is-active .giscus-mount[data-giscus-term="' + term + '"]');
+      if (!activeWrap) return;
       var cfg = window.KRWG.giscus;
       if (!cfg.repoId || !catId) {
-        wrap.innerHTML = giscusHintHtml('krwg-' + term);
+        activeWrap.innerHTML = giscusHintHtml('krwg-' + term);
         return;
       }
       var discussionNum = cfg.discussions && cfg.discussions[term];
@@ -462,7 +476,7 @@
       s.setAttribute('data-lang', getLang());
       s.crossOrigin = 'anonymous';
       s.async = true;
-      wrap.appendChild(s);
+      activeWrap.appendChild(s);
     });
   }
 
