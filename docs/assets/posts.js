@@ -1,12 +1,10 @@
 (function () {
   'use strict';
 
-  window.KRWG_TELEGRAPH = window.KRWG_TELEGRAPH || [
-    'https://telegra.ph/THE-DESK-PROJECT-RU-11-02'
-  ];
+  window.KRWG_TELEGRAPH = window.KRWG_TELEGRAPH || [];
 
   var TELEGRAPH_API = 'https://api.telegra.ph';
-  var CACHE_URL = 'assets/data/posts-cache.json?v=20261224f';
+  var CACHE_URL = 'assets/data/posts-cache.json?v=20270102a';
   var pageCache = new Map();
   var cachePromise = null;
   var MARKS = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];

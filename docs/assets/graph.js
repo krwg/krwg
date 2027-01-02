@@ -22,28 +22,42 @@
     return key;
   }
 
+  function featureOn(name) {
+    var features = window.KRWG_FEATURES;
+    if (!features || typeof features[name] === 'undefined') return true;
+    return features[name] !== false;
+  }
+
   function buildGraph() {
+    var petOn = featureOn('pet');
+    var postsOn = featureOn('posts');
     var nodes = [
       { id: 'krwg', group: 'hub', hash: '#home', r: 8, labelKey: 'graph.node.krwg' },
       { id: 'home', group: 'page', hash: '#home', r: 5.2, labelKey: 'graph.node.home' },
       { id: 'bio', group: 'page', hash: '#bio', r: 5.2, labelKey: 'graph.node.bio' },
-      { id: 'pet', group: 'page', hash: '#pet', r: 5.2, labelKey: 'graph.node.pet' },
-      { id: 'posts', group: 'post', hash: '#posts', r: 5.2, labelKey: 'graph.node.posts' },
       { id: 'contact', group: 'page', hash: '#contact', r: 5.2, labelKey: 'graph.node.contact' },
       { id: 'graph', group: 'page', hash: '#graph', r: 5.2, labelKey: 'graph.node.graph' },
-      { id: 'zapp', group: 'project', hash: 'https://krwg.github.io/zapp/', external: true, r: 6, labelKey: 'graph.node.zapp' },
-      { id: 'blip', group: 'project', hash: 'https://krwg.github.io/blip/', external: true, r: 5.5, labelKey: 'graph.node.blip' },
       { id: 'tiver', group: 'note', hash: 'https://github.com/krwg/tiver', external: true, r: 4.5, labelKey: 'graph.node.tiver' },
       { id: 'work', group: 'note', hash: 'https://krwg.github.io/when-i-work/', external: true, r: 4.2, labelKey: 'graph.node.work' }
     ];
     var edges = [
-      ['krwg', 'home'], ['krwg', 'bio'], ['krwg', 'pet'], ['krwg', 'posts'], ['krwg', 'contact'], ['krwg', 'graph'],
-      ['pet', 'zapp'], ['pet', 'blip'],
-      ['bio', 'tiver'], ['bio', 'zapp'], ['bio', 'blip'],
-      ['posts', 'krwg'],
+      ['krwg', 'home'], ['krwg', 'bio'], ['krwg', 'contact'], ['krwg', 'graph'],
+      ['bio', 'tiver'],
       ['home', 'work'],
-      ['graph', 'home'], ['graph', 'bio'], ['graph', 'pet'], ['graph', 'posts'], ['graph', 'contact']
+      ['graph', 'home'], ['graph', 'bio'], ['graph', 'contact']
     ];
+    if (petOn) {
+      nodes.splice(3, 0, { id: 'pet', group: 'page', hash: '#pet', r: 5.2, labelKey: 'graph.node.pet' });
+      nodes.push(
+        { id: 'zapp', group: 'project', hash: 'https://krwg.github.io/zapp/', external: true, r: 6, labelKey: 'graph.node.zapp' },
+        { id: 'blip', group: 'project', hash: 'https://krwg.github.io/blip/', external: true, r: 5.5, labelKey: 'graph.node.blip' }
+      );
+      edges.push(['krwg', 'pet'], ['pet', 'zapp'], ['pet', 'blip'], ['bio', 'zapp'], ['bio', 'blip'], ['graph', 'pet']);
+    }
+    if (postsOn) {
+      nodes.splice(petOn ? 4 : 3, 0, { id: 'posts', group: 'post', hash: '#posts', r: 5.2, labelKey: 'graph.node.posts' });
+      edges.push(['krwg', 'posts'], ['posts', 'krwg'], ['graph', 'posts']);
+    }
     nodes.forEach(function (n) { n.label = t(n.labelKey); });
     return { nodes: nodes, edges: edges };
   }

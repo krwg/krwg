@@ -156,6 +156,12 @@ nav a:hover::after, nav a.is-active::after { width: 100%; }
   gap: 18px;
 }
 .mobile-drawer.is-open { display: flex; }
+nav li[hidden],
+.mobile-drawer a[hidden],
+.page-view[data-feature][hidden] {
+  display: none !important;
+}
+
 .mobile-drawer a {
   font-family: var(--mono);
   font-size: 11px;

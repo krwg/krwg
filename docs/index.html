@@ -17,8 +17,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Shippori+Mincho:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/krwg.css?v=20261224f">
+<link rel="stylesheet" href="assets/krwg.css?v=20270102a">
 <script src="assets/giscus-config.js"></script>
+<script>
+window.KRWG_FEATURES = { pet: false, posts: false };
+</script>
 <script>
 (function(){
   var t=localStorage.getItem('krwg-theme');
@@ -48,9 +51,9 @@
   <ul>
     <li><a href="#home" data-nav="home" data-i18n="nav.home">Главная</a></li>
     <li><a href="#bio" data-nav="bio" data-i18n="nav.bio">Биография</a></li>
-    <li><a href="#pet" data-nav="pet" data-i18n="nav.pet">Избранные проекты</a></li>
+    <li data-feature="pet" hidden><a href="#pet" data-nav="pet" data-i18n="nav.pet">Избранные проекты</a></li>
     <li><a href="#contact" data-nav="contact" data-i18n="nav.contact">Контакт</a></li>
-    <li><a href="#posts" data-nav="posts" data-i18n="nav.posts">Посты</a></li>
+    <li data-feature="posts" hidden><a href="#posts" data-nav="posts" data-i18n="nav.posts">Посты</a></li>
     <li><a href="#graph" data-nav="graph" data-i18n="nav.graph">Граф</a></li>
   </ul>
   <button type="button" class="nav-btn nav-menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
@@ -59,9 +62,9 @@
 <div class="mobile-drawer" id="mobileDrawer">
   <a href="#home" data-nav="home" data-i18n="nav.home">Главная</a>
   <a href="#bio" data-nav="bio" data-i18n="nav.bio">Биография</a>
-  <a href="#pet" data-nav="pet" data-i18n="nav.pet">Избранные проекты</a>
+  <a href="#pet" data-nav="pet" data-feature="pet" data-i18n="nav.pet" hidden>Избранные проекты</a>
   <a href="#contact" data-nav="contact" data-i18n="nav.contact">Контакт</a>
-  <a href="#posts" data-nav="posts" data-i18n="nav.posts">Посты</a>
+  <a href="#posts" data-nav="posts" data-feature="posts" data-i18n="nav.posts" hidden>Посты</a>
   <a href="#graph" data-nav="graph" data-i18n="nav.graph">Граф</a>
 </div>
 
@@ -105,7 +108,7 @@
     <div class="graph-legend" aria-hidden="true">
       <span><i class="gl gl-hub"></i><span data-i18n="graph.legend.hub">krwg</span></span>
       <span><i class="gl gl-page"></i><span data-i18n="graph.legend.page">Страницы</span></span>
-      <span><i class="gl gl-project"></i><span data-i18n="graph.legend.project">Проекты</span></span>
+      <span data-feature="pet" hidden><i class="gl gl-project"></i><span data-i18n="graph.legend.project">Проекты</span></span>
       <span><i class="gl gl-note"></i><span data-i18n="graph.legend.note">Заметки</span></span>
     </div>
     <div class="graph-canvas-wrap" id="graphCanvasWrap">
@@ -294,7 +297,7 @@
 </div>
 </div>
 
-<div class="page-view" data-page="pet" hidden>
+<div class="page-view" data-page="pet" data-feature="pet" hidden>
 <div class="page-section">
   <div class="section-header reveal">
     <span class="section-num">02</span>
@@ -302,51 +305,7 @@
   </div>
   <p class="pet-lead reveal" data-i18n="pet.lead">Два продукта, которые сейчас развиваю дальше первой рабочей версии.</p>
 
-  <div class="projects-grid reveal">
-    <article class="project-card project-card--wa">
-      <span class="project-mark" aria-hidden="true">一</span>
-      <div class="project-card-inner">
-        <div class="project-head">
-          <span class="project-hanko project-hanko--live" data-i18n="pet.zapp.hanko">現行</span>
-          <span class="project-status" data-i18n="pet.zapp.status">В релизе</span>
-        </div>
-        <h3 class="project-name">zapp</h3>
-        <p class="project-reading" aria-hidden="true">ザップ</p>
-        <p class="project-tagline" data-i18n="pet.zapp.tag">Тихий клиент для zapret</p>
-        <div class="project-desc">
-          <p data-i18n="pet.zapp.1">zapp — настольный клиент на Rust и Tauri для Windows. Он подбирает рабочую стратегию zapret под провайдера, держит её в фоне и показывает, живы ли YouTube и Discord.</p>
-          <p data-i18n="pet.zapp.2">Вместо BAT-файлов и открытой консоли — одна кнопка, трей и раздельные обновления приложения, движка и стратегий.</p>
-        </div>
-        <div class="project-meta">Rust · Tauri · React · Windows</div>
-        <a href="https://krwg.github.io/zapp/" class="project-link" target="_blank" rel="noopener">
-          Site
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-    </article>
-
-    <article class="project-card project-card--wa">
-      <span class="project-mark" aria-hidden="true">二</span>
-      <div class="project-card-inner">
-        <div class="project-head">
-          <span class="project-hanko project-hanko--live" data-i18n="pet.blip.hanko">現行</span>
-          <span class="project-status" data-i18n="pet.blip.status">Активный</span>
-        </div>
-        <h3 class="project-name">BLIP</h3>
-        <p class="project-reading" aria-hidden="true">ブリップ</p>
-        <p class="project-tagline" data-i18n="pet.blip.tag">LAN-мессенджер</p>
-        <div class="project-desc">
-          <p data-i18n="pet.blip.1">BLIP — пиринговый мессенджер для одной локальной сети или VPN. Текст, файлы, голос, видео и демонстрация экрана без облака, серверов и аккаунтов.</p>
-          <p data-i18n="pet.blip.2">Стабильная линия — Electron Spark. Параллельно идёт бета на Rust и Tauri.</p>
-        </div>
-        <div class="project-meta">Electron · Tauri · Rust · WebRTC</div>
-        <a href="https://krwg.github.io/blip/" class="project-link" target="_blank" rel="noopener">
-          Site
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-    </article>
-  </div>
+  <div class="projects-grid reveal"></div>
 </div>
 <div class="comments-section">
   <div class="comments-head" data-i18n="comments.title">Обсуждение</div>
@@ -354,7 +313,7 @@
 </div>
 </div>
 
-<div class="page-view" data-page="posts" hidden>
+<div class="page-view" data-page="posts" data-feature="posts" hidden>
 <div class="page-section posts-page">
   <div id="postsListView">
     <div class="section-header reveal">
@@ -423,9 +382,9 @@
 </footer>
 </div>
 
-<script src="assets/sakura-bg.js?v=20261224f"></script>
-<script src="assets/posts.js?v=20261224f"></script>
-<script src="assets/graph.js?v=20261224f"></script>
-<script src="assets/krwg.js?v=20261224f"></script>
+<script src="assets/sakura-bg.js?v=20270102a"></script>
+<script src="assets/posts.js?v=20270102a"></script>
+<script src="assets/graph.js?v=20270102a"></script>
+<script src="assets/krwg.js?v=20270102a"></script>
 </body>
 </html>

@@ -196,7 +196,24 @@
     }
   };
 
-  var COMMENT_SECTIONS = ['bio', 'graph', 'pet', 'posts', 'contact'];
+  function featureOn(name) {
+    var features = window.KRWG_FEATURES;
+    if (!features || typeof features[name] === 'undefined') return true;
+    return features[name] !== false;
+  }
+
+  function enabledPages() {
+    var pages = ['home', 'bio', 'contact', 'graph'];
+    if (featureOn('pet')) pages.push('pet');
+    if (featureOn('posts')) pages.push('posts');
+    return pages;
+  }
+
+  function enabledCommentSections() {
+    return ['bio', 'graph', 'contact'].concat(featureOn('pet') ? ['pet'] : []).concat(featureOn('posts') ? ['posts'] : []);
+  }
+
+  var COMMENT_SECTIONS = enabledCommentSections();
   var LANGS = ['ru', 'en', 'ja'];
   var html = document.documentElement;
   var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -228,7 +245,7 @@
       if (window.krwgStopGraph) window.krwgStopGraph();
       window.krwgInitGraph();
     }
-    if (getRoute() === 'posts' && window.krwgPostsRoute) {
+    if (featureOn('posts') && getRoute() === 'posts' && window.krwgPostsRoute) {
       window.krwgPostsRoute(getSubRoute());
     }
     loadGiscus(getRoute(), true);
@@ -308,7 +325,7 @@
 
   function getRoute() {
     var page = parseHash().page;
-    var pages = ['home', 'bio', 'pet', 'contact', 'posts', 'graph'];
+    var pages = enabledPages();
     return pages.indexOf(page) >= 0 ? page : 'home';
   }
 
@@ -352,7 +369,7 @@
     } else if (window.krwgStopGraph) {
       window.krwgStopGraph();
     }
-    if (route === 'posts' && window.krwgPostsRoute) {
+    if (featureOn('posts') && route === 'posts' && window.krwgPostsRoute) {
       window.krwgPostsRoute(getSubRoute());
     }
     if (COMMENT_SECTIONS.indexOf(route) >= 0) loadGiscus(route);
