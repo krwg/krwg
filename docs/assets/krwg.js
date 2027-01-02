@@ -361,7 +361,12 @@
   }
 
   function onRouteChange() {
+    var requested = parseHash().page;
     var route = getRoute();
+    if (requested && enabledPages().indexOf(requested) < 0 && location.hash !== '#home') {
+      location.hash = '#home';
+      return;
+    }
     showPage(route);
     setActiveNav(route);
     if (route === 'graph') {

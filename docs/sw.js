@@ -1,4 +1,4 @@
-const CACHE = 'krwg-v15';
+const CACHE = 'krwg-v16';
 const ASSETS = [
   './',
   './index.html',
