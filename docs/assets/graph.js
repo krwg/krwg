@@ -38,7 +38,7 @@
       { id: 'contact', group: 'page', hash: '#contact', r: 5.2, labelKey: 'graph.node.contact' },
       { id: 'graph', group: 'page', hash: '#graph', r: 5.2, labelKey: 'graph.node.graph' },
       { id: 'tiver', group: 'note', hash: 'https://github.com/krwg/tiver', external: true, r: 4.5, labelKey: 'graph.node.tiver' },
-      { id: 'work', group: 'note', hash: 'https://krwg.github.io/when-i-work/', external: true, r: 4.2, labelKey: 'graph.node.work' }
+      { id: 'work', group: 'note', hash: 'https://github.com/krwg/schedule', external: true, r: 4.2, labelKey: 'graph.node.work' }
     ];
     var edges = [
       ['krwg', 'home'], ['krwg', 'bio'], ['krwg', 'contact'], ['krwg', 'graph'],
