@@ -901,6 +901,7 @@ html[data-reduced-motion="true"] .portrait-petal { animation: none; }
 }
 
 .graph-legend > span { display: inline-flex; align-items: center; gap: 7px; }
+.graph-legend > span[hidden] { display: none !important; }
 
 .gl {
   width: 8px; height: 8px; border-radius: 50%;
