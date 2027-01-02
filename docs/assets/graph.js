@@ -36,12 +36,10 @@
       { id: 'bio', group: 'page', hash: '#bio', r: 5.2, labelKey: 'graph.node.bio' },
       { id: 'contact', group: 'page', hash: '#contact', r: 5.2, labelKey: 'graph.node.contact' },
       { id: 'graph', group: 'page', hash: '#graph', r: 5.2, labelKey: 'graph.node.graph' },
-      { id: 'tiver', group: 'link', hash: 'https://github.com/krwg/tiver', external: true, r: 4.5, labelKey: 'graph.node.tiver' },
       { id: 'work', group: 'link', hash: 'https://krwg.github.io/schedule/', external: true, r: 4.2, labelKey: 'graph.node.work' }
     ];
     var edges = [
       ['krwg', 'home'], ['krwg', 'bio'], ['krwg', 'contact'], ['krwg', 'graph'],
-      ['bio', 'tiver'],
       ['home', 'work'],
       ['graph', 'home'], ['graph', 'bio'], ['graph', 'contact']
     ];
