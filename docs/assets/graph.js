@@ -4,8 +4,7 @@
   var GROUP_COLORS = {
     hub: function () { return css('--accent'); },
     page: function () { return css('--fg-light'); },
-    post: function () { return css('--fg-dim'); },
-    project: function () { return css('--accent'); },
+    link: function () { return css('--accent'); },
     note: function () { return css('--sakura'); }
   };
 
@@ -37,8 +36,8 @@
       { id: 'bio', group: 'page', hash: '#bio', r: 5.2, labelKey: 'graph.node.bio' },
       { id: 'contact', group: 'page', hash: '#contact', r: 5.2, labelKey: 'graph.node.contact' },
       { id: 'graph', group: 'page', hash: '#graph', r: 5.2, labelKey: 'graph.node.graph' },
-      { id: 'tiver', group: 'note', hash: 'https://github.com/krwg/tiver', external: true, r: 4.5, labelKey: 'graph.node.tiver' },
-      { id: 'work', group: 'note', hash: 'https://krwg.github.io/schedule/', external: true, r: 4.2, labelKey: 'graph.node.work' }
+      { id: 'tiver', group: 'link', hash: 'https://github.com/krwg/tiver', external: true, r: 4.5, labelKey: 'graph.node.tiver' },
+      { id: 'work', group: 'link', hash: 'https://krwg.github.io/schedule/', external: true, r: 4.2, labelKey: 'graph.node.work' }
     ];
     var edges = [
       ['krwg', 'home'], ['krwg', 'bio'], ['krwg', 'contact'], ['krwg', 'graph'],
@@ -49,13 +48,13 @@
     if (petOn) {
       nodes.splice(3, 0, { id: 'pet', group: 'page', hash: '#pet', r: 5.2, labelKey: 'graph.node.pet' });
       nodes.push(
-        { id: 'zapp', group: 'project', hash: 'https://krwg.github.io/zapp/', external: true, r: 6, labelKey: 'graph.node.zapp' },
-        { id: 'blip', group: 'project', hash: 'https://krwg.github.io/blip/', external: true, r: 5.5, labelKey: 'graph.node.blip' }
+        { id: 'zapp', group: 'link', hash: 'https://krwg.github.io/zapp/', external: true, r: 6, labelKey: 'graph.node.zapp' },
+        { id: 'blip', group: 'link', hash: 'https://krwg.github.io/blip/', external: true, r: 5.5, labelKey: 'graph.node.blip' }
       );
       edges.push(['krwg', 'pet'], ['pet', 'zapp'], ['pet', 'blip'], ['bio', 'zapp'], ['bio', 'blip'], ['graph', 'pet']);
     }
     if (postsOn) {
-      nodes.splice(petOn ? 4 : 3, 0, { id: 'posts', group: 'post', hash: '#posts', r: 5.2, labelKey: 'graph.node.posts' });
+      nodes.splice(petOn ? 4 : 3, 0, { id: 'posts', group: 'note', hash: '#posts', r: 5.2, labelKey: 'graph.node.posts' });
       edges.push(['krwg', 'posts'], ['posts', 'krwg'], ['graph', 'posts']);
     }
     nodes.forEach(function (n) { n.label = t(n.labelKey); });
@@ -80,15 +79,15 @@
 
   function layoutNodes(meta) {
     var hub = meta.filter(function (n) { return n.group === 'hub'; });
-    var pages = meta.filter(function (n) { return n.group === 'page' || n.group === 'post'; });
-    var projects = meta.filter(function (n) { return n.group === 'project'; });
+    var pages = meta.filter(function (n) { return n.group === 'page'; });
+    var links = meta.filter(function (n) { return n.group === 'link'; });
     var notes = meta.filter(function (n) { return n.group === 'note'; });
     var placed = [];
     hub.forEach(function (n) {
       placed.push(Object.assign({}, n, { x: 0, y: 0, vx: 0, vy: 0 }));
     });
     placed = placed.concat(placeRing(pages, 155, -Math.PI / 2));
-    placed = placed.concat(placeRing(projects, 265, -Math.PI / 2 + 0.2));
+    placed = placed.concat(placeRing(links, 265, -Math.PI / 2 + 0.2));
     placed = placed.concat(placeRing(notes, 340, Math.PI / 5));
     return placed;
   }
@@ -255,7 +254,7 @@
         ctx.arc(n.x, n.y, n.r * (active ? 1.35 : 1), 0, Math.PI * 2);
         ctx.fillStyle = (GROUP_COLORS[n.group] || GROUP_COLORS.page)();
         ctx.fill();
-        if (n.group === 'project' || n.group === 'hub') {
+        if (n.group === 'link' || n.group === 'hub') {
           ctx.strokeStyle = css('--accent');
           ctx.lineWidth = (active ? 1.4 : 0.9) / state.cam.scale;
           ctx.globalAlpha = active ? 1 : 0.45;
@@ -325,9 +324,8 @@
             var node = state.nodes.find(function (x) { return x.id === id; });
             return node && node.label;
           }).filter(Boolean).slice(0, 6);
-          var kind = n.group === 'project' ? t('graph.legend.project')
+          var kind = n.group === 'link' ? t('graph.legend.link')
             : n.group === 'note' ? t('graph.legend.note')
-            : n.group === 'hub' ? t('graph.legend.hub')
             : t('graph.legend.page');
           var bl = labels.length
             ? '<span class="graph-tip-back">' + esc(t('graph.backlinks')) + ' · ' + labels.map(esc).join(' · ') + '</span>'

@@ -911,6 +911,7 @@ html[data-reduced-motion="true"] .portrait-petal { animation: none; }
 .gl-hub { background: var(--accent); }
 .gl-page { background: var(--fg-light); }
 .gl-project { background: var(--accent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent); }
+.gl-link { background: var(--accent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent); }
 .gl-note { background: var(--sakura); }
 
 .graph-canvas-wrap {
